@@ -3,6 +3,9 @@
 Extended country research for public template bots. The packed templates keep a compact country summary. This repository holds the fuller country notes.
 
 ## Bots
+- [Payroll](payroll/README.md)
 - [Profit](profit/README.md)
+- [Savings](savings/README.md)
+- [Study](study/README.md)
 
 Checked 24 December 2026. Educational reference only. Confirm current rules with official sources.
