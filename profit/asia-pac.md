@@ -1,0 +1,19 @@
+# Asia-Pacific & South Asia — Business Profit Research (Checked 24 Dec 2026)
+
+## South Asia
+- **India:** ICAI AS / Ind AS & Companies Act 2013 Schedule III (https://www.icai.org/post/accounting-standards); Income-tax Act s.115BAA 22% domestic company option (+ surcharge/cess, https://www.incometaxindia.gov.in/w/section-115baa-8); s.44AD presumptive profit (https://www.incometaxindia.gov.in/w/if-a-person-adopts-the-presumptive-taxation-scheme-of-section-44ad-then-is-he-required-to-maintain-books-of-account-as-per-section-44aa-); Companies Act s.123 dividend out of profits after depreciation.
+- **Bangladesh:** Statutory CIT benchmark 27.5% (varies by listed/non-listed/cashless compliance — verify live with NBR); Financial Reporting Council / IFRS-based standards; Companies Act 1994 dividend rules.
+- **Pakistan:** Statutory CIT benchmark 29% (small company lower rate & super tax — verify live with FBR); ICAP IFRS / AFRS for SMEs; Companies Act 2017 s.240 dividends out of profits.
+- **Sri Lanka:** Statutory CIT benchmark 30% (verify sector/SME concessions live with IRD Sri Lanka); SLFRS / LKAS (IFRS-converged); Companies Act No. 7 of 2007 s.56 solvency test for distributions.
+
+## East & Southeast Asia
+- **China (PRC):** CAS / ASBE; PRC EIT Law (https://zhejiang.chinatax.gov.cn/art/2024/10/30/art_26318_626886.html) — Art. 4 standard 25%, Art. 28 small low-profit 20% (verify current MOF/STA small-micro effective relief live), high-tech 15%; PRC Company Law 10% statutory surplus reserve up to 50% of registered capital.
+- **Hong Kong:** HKFRS / SME-FRS; IRD two-tiered Profits Tax (https://www.ird.gov.hk/eng/tax/bus_pft.htm, https://www.ird.gov.hk/eng/faq/2tr.htm) — 8.25% first HK$2M (7.5% unincorporated), 16.5% above (15% unincorporated); Companies Ordinance s.297 realised-profits rule.
+- **Malaysia:** MFRS / MPERS; LHDN (https://www.hasil.gov.my/en/syarikat/kadar-cukai-syarikat/) — 24% standard; SME (paid-up <=RM2.5M, gross income <=RM50M) 15% first RM150k, 17% RM150,001-RM600k, 24% above; Companies Act 2016 s.131-132 profits + 12-month solvency test.
+- **Singapore:** SFRS(I) / SFRS for Small Entities; IRAS (https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates) — flat 17% CIT + Start-Up/Partial Tax Exemption + Budget 2026 40% CIT Rebate for YA 2026 (min SGD $1,500 Cash Grant if >=1 local employee in 2025); Companies Act s.403 dividends out of profits.
+- **Japan:** J-GAAP / JMIS / IFRS; NTA No. 5759 (https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5759.htm) — 23.20% ordinary national rate; SME (capital <=JPY 100M) 15% on first JPY 8M (17% specified high-income SME; 19% exclusion-subject), 23.20% above + local taxes; Kaisha-ho distributable amount (*bunpai-kano-gaku*).
+- **South Korea:** K-IFRS / K-GAAP; NTS 2026+ rates (https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7746&mi=2372) — 10% (<=KRW 200M), 20% (>200M-20B), 22% (>20B-300B), 25% (>300B) + 10% local income tax; Commercial Act Art. 462 dividend limit.
+
+## Oceania
+- **Australia:** AASB / ERA (https://www.aasb.gov.au/pronouncements/accounting-standards/) & business.gov.au P&L guide (https://business.gov.au/finance/financial-tools-and-templates/set-up-a-profit-and-loss-statement); ATO 2025-26 25% base rate entities / 30% otherwise (https://www.ato.gov.au/tax-rates-and-codes/company-tax-rates/tax-rates-2025-26); Corporations Act 2001 s.254T net-assets test (https://www.legislation.gov.au/C2004A00818/2025-07-09/2025-07-09/text/original/epub/OEBPS/document_5/document_5.html).
+- **New Zealand:** XRB Tier 1/2 NZ IFRS (https://www.xrb.govt.nz/standards/accounting-standards/for-profit-standards/); IRD 28% companies (https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/tax-rates-for-businesses); Companies Act 1993 s.52 solvency test (https://www.legislation.govt.nz/act/public/1993/0105/latest/DLM320169.html).
