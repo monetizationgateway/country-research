@@ -55,8 +55,8 @@
 - Chile Superintendencia de Pensiones: https://www.spensiones.cl/
 
 ## Read-Only GitHub Release & Hub Pages (All Verified HTTP 200)
-- https://github.com/PolicyEngine/policyengine-uk/releases (policyengine-uk 3.18.0, 24 Dec 2026)
-- https://github.com/openfisca/openfisca-core/releases (46.1.1, 30 Nov 2026)
+- https://github.com/PolicyEngine/policyengine-uk/releases (24 Dec 2026: version unverified; releases list did not confirm 3.18.0)
+- https://github.com/openfisca/openfisca-core/releases (24 Dec 2026: version unverified; releases list did not confirm 46.1.1)
 - https://github.com/lifelib-dev/lifelib/releases (lifelib v0.17.7, 20 Dec 2026)
 - https://github.com/monetizationgateway
 - https://github.com/monetizationgateway/hr-hub

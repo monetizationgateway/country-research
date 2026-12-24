@@ -12,7 +12,7 @@
 ## South Asia
 - **India**:
   - PFRDA (https://www.pfrda.org.in/) & NPS Trust (https://npstrust.org.in/): National Pension System (Tier I/II), NPS Vatsalya, Atal Pension Yojana (APY), and **Unified Pension Scheme (UPS)** effective 1 April 2025 for Central Government employees under NPS.
-  - Ministry of Labour & Employment (https://labour.gov.in/): EPF & EPS (12% + 12%, 8.33% EPS on ₹15,000 wage ceiling; verify annual EPF interest circular live on epfindia.gov.in).
+  - Ministry of Labour & Employment (https://labour.gov.in/): EPF & EPS (12% + 12%, 8.33% EPS on the ₹25,000 monthly wage ceiling, raised from ₹15,000 on 17 September 2026 (https://pib.gov.in/PressReleasePage.aspx?PRID=2316663); verify annual EPF interest circular live on epfindia.gov.in).
 - **Bangladesh**:
   - Universal Pension Authority (https://www.upension.gov.bd/, HTTP 200 verified): Universal Pension Scheme (Probash, Pragati, Suraksha, Samata schemes for private/expatriate/informal citizens; Shariah-compliant option announced in 2026). Verify current monthly contribution tiers live on upension.gov.bd.
 - **Sri Lanka**:
