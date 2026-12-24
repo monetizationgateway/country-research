@@ -1,0 +1,23 @@
+# Europe, Switzerland, Sweden, Russia & All Mediterranean Countries (checked 24 Dec 2026)
+
+## EU-Wide Framework (applies across all 27 EU Member States)
+- **Digital Content & Services Directive (EU) 2019/770:** Conformity, mandatory security/functionality updates, remedies. Portal: https://europa.eu/youreurope/citizens/consumers/shopping/guarantees/index_en.htm
+- **Cyber Resilience Act (Regulation (EU) 2024/2847):** Vulnerability/incident reporting in force from 11 Sep 2026; main software security obligations from 11 Dec 2027. Source: https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act
+- **Software Directive (2009/24/EC):** Computer programs protected as literary works; backup copies, interoperability decompilation, and EU exhaustion of distribution rights for qualifying perpetual copies.
+
+## Verified European Nations
+- **Germany:** § 312k BGB two-step online cancellation button (Kuendigungsbutton); § 327 ff. BGB digital products; 14-day online withdrawal. Sources: https://www.evz.de/themen/einkaufen-digitales/online-handel/online-abos/ and https://www.verbraucherzentrale.de/kuendigungsbutton-nicht-gefunden-so-muss-die-onlinekuendigung-aussehen-78472
+- **France (Mediterranean & EU):** 3-click online cancellation (Art. L215-1-1 Code de la consommation, in force 1 Jun 2023) plus EU digital content rules. Source: https://presse.economie.gouv.fr/01062023-cp-entree-en-vigueur-de-la-resiliation-en-ligne-des-contrats-en-trois-clics/
+- **Netherlands:** ACM Guidelines on Online Consumer Protection & subscription cancellation (same ease as sign-up). Sources: https://www.acm.nl/en/publications/guidelines-protection-online-consumer and https://consument.acm.nl/aankoop-dienst-annuleren/abonnement-opzeggen
+- **Switzerland:** Federal Copyright Act (CopA/URG, SR 231.1) protects computer programs with lawful backup & interoperability exceptions; Unfair Competition Act (UWG) governs misleading online terms. Source: https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en (non-EU; national consumer subscription nuances verify on install).
+- **Sweden:** EU Member State (Directive 2019/770, CRA 2024/2847, Software Directive 2009/24/EC); Konsumentkoplagen (2022:260) covers digital content; WIPO Lex IP profile: https://www.wipo.int/wipolex/en/members/profile/SE (konsumentverket.se returned 403 on automated fetch; verify on install).
+- **Russia:** Civil Code Part IV protects computer programs (including backup/adaptation rights for lawful users) and Consumer Protection Law governs consumer digital goods; WIPO Lex IP profile: https://www.wipo.int/wipolex/en/members/profile/RU (national consumer portal not individually verified on 24 Dec 2026; gap marked — verify on install).
+
+## All 22 Mediterranean Countries
+- **EU Mediterranean (Croatia, Cyprus, France, Greece, Italy, Malta, Slovenia, Spain):** Covered by EU Directive 2019/770, Software Directive 2009/24/EC, and Cyber Resilience Act (EU) 2024/2847. France verified above; national consumer portals for Croatia, Cyprus, Greece, Italy, Malta, Slovenia, and Spain not individually fetched on 24 Dec 2026 — verify national cancellation-button nuances on install.
+- **Turkey (Turkiye):** WIPO Lex IP/software profile verified: https://www.wipo.int/wipolex/en/members/profile/TR (national consumer/e-commerce subscription rules gap — verify on install).
+- **Israel:** WIPO Lex IP/software profile verified: https://www.wipo.int/wipolex/en/members/profile/IL (Consumer Protection Law 1981 recurring-transaction cancellation rules — verify exact statutory text on install).
+- **Egypt:** WIPO Lex IP/software profile verified: https://www.wipo.int/wipolex/en/members/profile/EG (national consumer/e-commerce portal gap — verify on install).
+- **Morocco:** WIPO Lex IP/software profile verified: https://www.wipo.int/wipolex/en/members/profile/MA (national consumer portal gap — verify on install).
+- **Other Mediterranean nations (Albania, Algeria, Bosnia and Herzegovina, Lebanon, Libya, Monaco, Montenegro, Palestine, Syria, Tunisia):** National software/subscription portals were not individually verified on 24 Dec 2026 (gap marked). On install in any of these countries, run the install-day alignment check against official national consumer and IP portals rather than guessing.
+- **Rest of Europe (Austria, Belgium, Bulgaria, Czechia, Denmark, Estonia, Finland, Hungary, Latvia, Lithuania, Luxembourg, Poland, Portugal, Romania, Slovakia, plus non-EU Norway, Iceland, Ukraine, Serbia, etc.):** EU Member States follow Directive 2019/770, Directive 2009/24/EC, and CRA 2024/2847; EEA (Norway, Iceland, Liechtenstein) aligns via EEA agreement; national portals not individually verified on 24 Dec 2026 (gap marked — verify on install).

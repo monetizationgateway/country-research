@@ -6,6 +6,7 @@ Extended country research for public template bots. The packed templates keep a 
 - [Payroll](payroll/README.md)
 - [Profit](profit/README.md)
 - [Savings](savings/README.md)
+- [Software](software/README.md)
 - [Study](study/README.md)
 
 Checked 24 December 2026. Educational reference only. Confirm current rules with official sources.

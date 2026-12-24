@@ -1,0 +1,8 @@
+# All 12 South American Countries: Software Rules (checked 24 Dec 2026)
+
+Verified WIPO Lex software/IP statutory portals (24 Dec 2026):
+- **Brazil:** https://www.wipo.int/wipolex/en/members/profile/BR — Software Law (Lei 9.609/1998) protects computer programs and permits lawful backup/integration copies; Consumer Defense Code (CDC, Lei 8.078/1990) gives a 7-day online withdrawal right and remedies for defective digital goods (verify current PROCON/SENACON guidance on install).
+- **Argentina:** https://www.wipo.int/wipolex/en/members/profile/AR — Law 11.723 covers software copyright; Consumer Protection Law (Ley 24.240) includes online cancellation ("boton de baja") rules (verify national consumer portal on install).
+- **Chile:** https://www.wipo.int/wipolex/en/members/profile/CL — Law 17.336 covers software copyright; Consumer Protection Law (Ley 19.496 / SERNAC) covers online subscription termination ease (verify SERNAC on install).
+- **Colombia:** https://www.wipo.int/wipolex/en/members/profile/CO — Law 23/1982 & Andean Decision 351 cover software copyright; Consumer Statute (Ley 1480/2011 / SIC) covers digital commerce & withdrawal rights (verify SIC on install).
+- **Other South American countries (Bolivia, Ecuador, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela):** National consumer and subscription portals were not individually verified on 24 Dec 2026 (gap marked; note Andean Decision 351 applies to Bolivia, Colombia, Ecuador, Peru for software copyright). On install in any of these countries, run the install-day alignment study on official national consumer and IP portals rather than guessing.
