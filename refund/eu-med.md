@@ -1,0 +1,28 @@
+# Refund Research: Europe, Mediterranean, Switzerland, Sweden & Russia
+Checked: 24 Dec 2026. Education only, not legal advice.
+
+## 1. EU / EEA Baseline (All 27 EU Member States + Norway & Iceland)
+- **Distance & Off-Premises Withdrawal (Directive 2011/83/EU)**: 14-day cooling-off period without reason from delivery (goods) or contract date (services). Trader refunds within 14 days of withdrawal notice (may wait for goods or proof of return), including basic outward delivery cost. Exceptions: custom goods, perishables, unsealed hygiene/media, started digital downloads with express consent, dated travel/events.
+  - Source: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
+- **Legal Guarantee of Conformity (Directives 2019/771 & 2019/770)**: Minimum 2-year legal guarantee for faulty/non-conforming goods, connected goods, and digital content/services. Free repair or replacement first; price reduction or full refund if impossible, delayed, or serious. Burden of proof on seller for at least 1 year.
+  - Sources: https://europa.eu/youreurope/citizens/consumers/shopping/guarantees/index_en.htm ; https://www.europe-consommateurs.eu/en/topics/guarantees/after-purchase/warranty/
+- **Cross-Border Redress**: European Consumer Centres Network (ECC-Net, 29 centres across EU + Norway + Iceland): https://www.eccnet.eu/
+
+## 2. Verified National Rules (Europe & Mediterranean)
+- **Sweden**: Consumer Sales Act (*Konsumentköplagen*) provides up to **3 years** to complain about faulty goods (with 2-year burden of proof on seller for original defects), plus EU 14-day distance cooling-off. Source: https://www.konsumentverket.se/en/articles/the-consumer-sales-act/
+- **Switzerland** (non-EU): Governed by the Swiss Code of Obligations (CO) and Federal Law Against Unfair Competition (LCD / RS 241). **No general statutory cooling-off period for online/e-commerce purchases** (unlike the EU 14-day rule); store policy governs change-of-mind returns. Statutory warranty for defective goods is generally 2 years under CO (unless validly modified by contract). Source: https://www.kmu.admin.ch/en/statutory-obligations-swiss-and-european-e-commerce-laws
+- **Spain** (EU Mediterranean): 3-year mandatory legal guarantee for consumer goods (from 1 Jan 2022) + EU 14-day online withdrawal. Source: https://portal-cec.consumo.gob.es/en/informacion-general/compras-online/garantias
+- **Netherlands**: Expected-lifespan conformity rule (can exceed 2 years) + EU 14-day withdrawal. Source: https://www.eccnederland.nl/en/check-your-rights/shopping-eu/what-are-my-guarantees-and-warranties-rights
+- **France** (EU Mediterranean): EU 14-day *droit de rétractation* + 2-year *garantie légale de conformité* (2-year presumption of defect for new goods). Source: https://www.europe-consommateurs.eu/en/topics/guarantees/after-purchase/warranty/
+- **Ireland**: Consumer Rights Act 2022 — 30-day short-term right to reject faulty goods, 6-year limitation, 14-day online cooling-off. Sources: https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/refunds ; https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/buying-online
+- **United Kingdom (England)**: Consumer Rights Act 2015 (30-day reject, 6-month repair/replace, 6-year limitation) + 14-day distance cooling-off + Section 75 (£100–£30,000 credit card joint liability). Sources: https://www.gov.uk/accepting-returns-and-giving-refunds ; https://www.moneyhelper.org.uk/en/everyday-money/credit/how-youre-protected-when-you-pay-by-card
+- **Turkey (Türkiye)** (non-EU Mediterranean): Consumer Protection Law No. 6502 (Article 48) grants a **14-day right of withdrawal** for distance/online contracts (with statutory exceptions such as custom goods, perishables, unsealed hygiene/media). Source: https://yaylalaw.com/articles/online-shopping-turkey-withdrawal-right-distance-contracts/
+- **EU Mediterranean Member States** (Italy, Greece, Portugal, Malta, Cyprus, Croatia, Slovenia) and **other EU Member States** (Austria, Belgium, Bulgaria, Czechia, Denmark, Estonia, Finland, Germany, Hungary, Latvia, Lithuania, Luxembourg, Poland, Romania, Slovakia): All share the verified EU floor (14-day distance withdrawal + minimum 2-year legal guarantee + ECC-Net). National extensions beyond the EU floor were not individually fetched from each national statute portal in this run — verify on the local ECC or national consumer authority page on install day.
+- **Non-EU Mediterranean States** (Albania, Bosnia and Herzegovina, Montenegro, Monaco, Morocco, Tunisia, Algeria, Libya, Lebanon, Syria, Palestine): See `me-arab.md` and `africa.md` for MENA states; Balkan/microstate national portals were **unverified** in this run — check national consumer protection agency on install day.
+
+## 3. Russia
+- **Law of the Russian Federation "On Protection of Consumer Rights" (No. 2300-1)**:
+  - **In-store non-defective goods**: 14-day right to exchange (or refund if no suitable replacement is available) for unused non-food goods, subject to the government list of non-returnable items.
+  - **Distance / online sales (Article 26.1)**: Buyer may cancel any time before delivery, and within **7 days** after receipt (extended to 3 months if return procedure was not provided in writing on delivery); seller refunds within **10 days** of demand (minus seller's return delivery cost).
+  - **Defective goods**: Right to repair, replacement, price reduction, or refund (monetary refund due within 10 days of claim).
+  - Regulator: Rospotrebnadzor (note: direct Russian government PDFs/portals were found in search results on 24 Dec 2026; verify live on install day if needed).

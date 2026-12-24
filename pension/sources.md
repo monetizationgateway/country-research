@@ -1,0 +1,63 @@
+# Verified Live Official Sources & GitHub Releases (Checked 24 Dec 2026)
+
+## Official Government & International Pension Sources (All Verified HTTP 200)
+- US IRS COLA Limits: https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions
+- US SSA 2026 COLA: https://www.ssa.gov/news/en/cola/factsheets/2026.html
+- US PBGC Guarantee: https://www.pbgc.gov/wr/benefits/guaranteed-benefits/maximum-guarantee
+- US DOL EBSA: https://www.dol.gov/agencies/ebsa
+- UK New State Pension: https://www.gov.uk/new-state-pension/what-youll-get
+- UK State Pension Age: https://www.gov.uk/state-pension-age
+- UK Workplace Pensions: https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay
+- UK Annual Allowance: https://www.gov.uk/tax-on-your-private-pension/annual-allowance
+- UK Pension Wise: https://www.moneyhelper.org.uk/en/pensions-and-retirement/pension-wise
+- Ireland State Pension: https://www.gov.ie/en/department-of-social-protection/services/state-pension-contributory/
+- Ireland Auto-Enrolment: https://www.gov.ie/en/department-of-social-protection/publications/auto-enrolment-your-questions-answered/
+- Ireland Pensions Authority: https://pensionsauthority.ie/
+- Canada CRA Limits: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html
+- Canada OAS: https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/benefit-amount.html
+- Australia ATO SG: https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee
+- Australia ATO Caps: https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/contributions-caps
+- Australia MoneySmart: https://moneysmart.gov.au/how-super-works
+- Australia Age Pension: https://www.servicesaustralia.gov.au/who-can-get-age-pension
+- New Zealand KiwiSaver: https://www.ird.govt.nz/kiwisaver-changes
+- New Zealand Super: https://www.workandincome.govt.nz/eligibility/seniors/superannuation/who-can-get-it.html
+- EU Your Europe: https://europa.eu/youreurope/citizens/work/retire-abroad/state-pensions-abroad/index_en.htm
+- EU EIOPA PEPP: https://www.eiopa.europa.eu/tools-and-data/registers-lists-and-databases/register-national-laws-regulations-and-administrative-provisions-regarding-pepp_en
+- Europe CLEISS 31-Country Ages: https://www.cleiss.fr/docs/ages_retraite.html
+- France Info Retraite: https://www.info-retraite.fr/portail-info/home.html
+- Netherlands SVB AOW: https://www.svb.nl/en/aow-pension
+- Netherlands SVB Age: https://www.svb.nl/en/aow-pension/aow-pension-age/your-aow-pension-age
+- Sweden Pensionsmyndigheten: https://www.pensionsmyndigheten.se/other-languages/english-engelska/english-engelska
+- Russia SFR: https://sfr.gov.ru/
+- OECD Pensions at a Glance 2025: https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en.html
+- India PFRDA: https://www.pfrda.org.in/
+- India NPS Trust: https://npstrust.org.in/
+- India Ministry of Labour: https://labour.gov.in/
+- Bangladesh Universal Pension: https://www.upension.gov.bd/
+- Sri Lanka EPF: https://epf.lk/
+- China PBOC/MOHRSS Guidelines: https://www.pbc.gov.cn/en/3688253/3689009/4180845/2025112115005115979/index.html
+- Hong Kong Labour Dept MPF Offsetting: https://www.labour.gov.hk/eng/news/aoa.htm
+- Hong Kong IRD MPF Tax: https://www.ird.gov.hk/eng/tax/abo_offset.htm
+- Malaysia PPA: https://www.ppa.my/
+- Malaysia KWAP: https://www.kwap.gov.my/
+- Singapore CPF Retirement Sum: https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum
+- Singapore CPF Contribution Rates: https://www.cpf.gov.sg/employer/infohub/news/cpf-related-announcements/new-contribution-rates
+- Japan Pension Service: https://www.nenkin.go.jp/tokusetsu/English/gaikoku_nenkinseido.html
+- Japan iDeCo: https://www.ideco-koushiki.jp/english/
+- South Korea NPS: https://www.nps.or.kr/eng/ntnlpnsplan/cntb/getOHAI0013M0.do
+- UAE GPSSA (GCC Overview): https://gpssa.gov.ae/pages/en/services/gcc-overview
+- Israel Gov.il Pensions: https://www.gov.il/en/departments/topics/pension_and_retirement
+- Turkey SGK: https://www.sgk.gov.tr/
+- South Africa SARS: https://www.sars.gov.za/
+- Nigeria PenCom: https://www.pencom.gov.ng/
+- Brazil INSS: https://www.gov.br/inss/pt-br
+- Argentina ANSES: https://www.anses.gob.ar/
+- Chile Superintendencia de Pensiones: https://www.spensiones.cl/
+
+## Read-Only GitHub Release & Hub Pages (All Verified HTTP 200)
+- https://github.com/PolicyEngine/policyengine-uk/releases (policyengine-uk 3.18.0, 24 Dec 2026)
+- https://github.com/openfisca/openfisca-core/releases (46.1.1, 30 Nov 2026)
+- https://github.com/lifelib-dev/lifelib/releases (lifelib v0.17.7, 20 Dec 2026)
+- https://github.com/monetizationgateway
+- https://github.com/monetizationgateway/hr-hub
+- https://github.com/monetizationgateway/civil-engineer-bot-toolkit

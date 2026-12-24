@@ -4,7 +4,9 @@ Extended country research for public template bots. The packed templates keep a 
 
 ## Bots
 - [Payroll](payroll/README.md)
+- [Pension](pension/README.md)
 - [Profit](profit/README.md)
+- [Refund](refund/README.md)
 - [Savings](savings/README.md)
 - [Software](software/README.md)
 - [Study](study/README.md)
