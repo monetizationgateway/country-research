@@ -1,0 +1,57 @@
+# Car — YouTube review log (checked 2026-12-25)
+
+Reviewed 53 unique videos; 49 passed filters; captioned videos read: see list.
+
+- [US] How to Check Used Car Before Buying - DIY Inspection — Scotty Kilmer (2011-12-30), captions read. https://www.youtube.com/watch?v=Rks40ng2C2Y
+- [CA] 12 Things To Check Before Buying A Used Car — DEBOSS GARAGE (2015-06-28), captions read. https://www.youtube.com/watch?v=vyaNeKZjHcI
+- [US] How To Make Your Car Last A Long Time - Simple Checks — Engineering Explained (2018-09-09), no captions. https://www.youtube.com/watch?v=Y3jcQCdeJAs
+- [US] 6 Maintenance Rules to Make Your Car Last 300,000 Miles — Chris from Beachside Auto Parts (2025-11-30), no captions. https://www.youtube.com/watch?v=8Ote9sLF0Jw
+- [DE] Die 9 Todsünden beim Gebrauchtwagenkauf - Bloch erklärt #43 |auto motor und sport — auto motor und sport (2018-08-29), no captions. https://www.youtube.com/watch?v=Rl-QhRCTCH8
+- [US] How To Properly Inspect a Used Car So You Wouldn't Buy a Lemon — The Car Care Nut (2025-05-24), no captions. https://www.youtube.com/watch?v=PAxh4gqwHbY
+- [US] Dealership Finance Managers HATE when you know these 6 things! #finance #carbuying #carfinance — Auto Finance Sense (2024-01-04), no captions. https://www.youtube.com/watch?v=zE_dtKt6NPw
+- [IN] Smartest Way to Buy Your First Car — Zero1 by Zerodha (2024-05-21), no captions. https://www.youtube.com/watch?v=wWrq4JHDuMc
+- [US] 7 Fees to NEVER PAY When Buying a Car — CarEdge (2024-02-03), captions read. https://www.youtube.com/watch?v=tuN5mH0mDKM
+- [US] How to Negotiate A Used Car RIGHT NOW | Don't Buy a Car Until You Watch THIS Video — CarEdge (2022-09-16), no captions. https://www.youtube.com/watch?v=AKJIycK-pyY
+- [US] Your Tacoma Can Last FOREVER - The Ultimate Maintenance Guide — Team Oil Drop (2024-01-06), captions read. https://www.youtube.com/watch?v=0aEkJhPr5u4
+- [US] How To Maintain Your Car For Beginners | The Ultimate Guide to Making Your Car Last Longer — The Car Care Nut (2025-03-01), captions read. https://www.youtube.com/watch?v=HJZXHfs0fgA
+- [US] How Dealers turn your Cash down into profit! Car Buying Tips — Chevy Dude (2021-06-06), no captions. https://www.youtube.com/watch?v=8uol2ve9KF0
+- [US] 4 things you MUST check before you buy any used car! CAR WIZARD shows how not to be scammed! — Car Wizard (2022-08-07), captions read. https://www.youtube.com/watch?v=XlTA5Laa48o
+- [IN] Car Dealers HATE When YOU KNOW THESE 7 THINGS! Insider Car Buying Tips — Untamed Motors (2025-07-02), no captions. https://www.youtube.com/watch?v=cFXOZlyCI7k
+- [US] How to Get a Car Loan (The Right Way) — Honest Finance (2018-09-01), no captions. https://www.youtube.com/watch?v=C3ma_enSYm8
+- [US] How To Use a Credit Union or Outside Bank to Finance Your Car in 2021 — CarEdge (2021-09-02), no captions. https://www.youtube.com/watch?v=1XjuvJdLHPw
+- [IN] 11 Must do things while buying a New Car | Gagan Choudhary — Gagan Choudhary (2023-01-10), captions read. https://www.youtube.com/watch?v=qf8mycH2Wpw
+- [BR] COMO AVALIAR um CARRO USADO | O Guia Completo — Bate-papo automotivo (2023-02-25), no captions. https://www.youtube.com/watch?v=nXlVpRTVGs8
+- [CA] How to negotiate & buy a used car. Love, Dad — Dad Advice From Bo (2023-10-23), captions read. https://www.youtube.com/watch?v=DW6CbYMz2uM
+- [US] Should I Buy a NEW or USED Car? (Updated 2025) — CarEdge (2025-03-05), captions read. https://www.youtube.com/watch?v=qCagB3vMNRs
+- [BR] 7 DICAS VALIOSAS para comprar um CARRO USADO! 🚗 — SR Motors (2020-04-22), no captions. https://www.youtube.com/watch?v=Q6o3V9xs0xU
+- [US] A Mechanics Guide To Maintaining Your Car — EricTheCarGuy (2023-09-01), no captions. https://www.youtube.com/watch?v=25-HG471MIc
+- [US] HOW TO INSPECT A USED CAR — ReDriven (2022-06-21), captions read. https://www.youtube.com/watch?v=IZapr0Xc0Ww
+- [UK] How To Buy A Used Car - Step By Step Guide & Tips - Great Britain — Conquer Driving (2025-08-11), no captions. https://www.youtube.com/watch?v=Qy16Y_7B3zw
+- [US] How to Spot a BAD Used Car Before You Buy It | Doug DeMuro — The Iced Coffee Hour Clips (2026-12-15), no captions. https://www.youtube.com/watch?v=yP7PbsdWWkM
+- [AU] 26 used cars you should be buying in 2026 — ReDriven (2026-05-10), captions read. https://www.youtube.com/watch?v=R6HXTE7TR4Y
+- [NG] First time car buying/financing mistakes TO AVOID — Financial Bunny (2022-11-30), captions read. https://www.youtube.com/watch?v=G_hk2FKyhEA
+- [IN] How to Negotiate a Car Price: Car Buying Tips and Advice — Edmunds Cars (2026-06-04), captions read. https://www.youtube.com/watch?v=LXZ-9HUwJqM
+- [US] Should You Buy a New Car or a Used Car? — Doug DeMuro (2026-08-09), no captions. https://www.youtube.com/watch?v=nw5m6tAYlU8
+- [DE] Experten-Tipps für den Gebrauchtwagenkauf: Was du wissen musst! | Markt WDR — ARD Marktcheck (2025-01-18), no captions. https://www.youtube.com/watch?v=0zsc6hw9RTg
+- [BR] O que OLHAR e CUIDAR ao comprar um carro USADO - dicas para não ser enganado, não caia em golpe — Opinião Sincera (2021-02-24), no captions. https://www.youtube.com/watch?v=8JrkYAYAgP0
+- [US] Should I Buy a NEW or USED Car? (2026) — CarEdge (2026-02-25), captions read. https://www.youtube.com/watch?v=LD8ojZBk3MI
+- [AU] 7 Steps to Buy a Car in Australia (And Things to AVOID!) — Living Simply Australia (2022-10-26), no captions. https://www.youtube.com/watch?v=DEwtYYtsKhI
+- [US] New VS. Used Car - Does Buying Lightly Used Really Save You Money? — Car Help Corner (2021-04-25), no captions. https://www.youtube.com/watch?v=9fzK6vH-XEs
+- [US] New vs Used Car || Does Buying Lightly Used Really Save You Money? — Car Help Corner (2025-06-22), captions read. https://www.youtube.com/watch?v=axZEoi6_zJQ
+- [DE] Auto kaufen: Die fünf wichtigsten Tipps für den Gebrauchtwagenkauf I ADAC — ADAC (2025-07-02), no captions. https://www.youtube.com/watch?v=WNafDojEL_0
+- [AU] What to look for when buying a second-hand car | ABC Australia — ABC Australia (2021-04-29), no captions. https://www.youtube.com/watch?v=Mi1G7YaA144
+- [ZA] WeBuyCars Is (Finally) Getting What They Deserve… — AISLESTORY (2026-12-23), captions read. https://www.youtube.com/watch?v=a4LLfET-Y8A
+- [US] F&I Training Tips: Subprime Auto Financing 101 — Finance Manager Training (2019-11-18), no captions. https://www.youtube.com/watch?v=xV-UL5tTS-4
+- [ZA] The Economics of Buying a Used Car in South Africa — Money with Thabo (2026-12-20), captions read. https://www.youtube.com/watch?v=lYLq7l8WblQ
+- [US] The Complete Used Car Inspection Checklist (Don't Skip This) — Smitty Sells Cars (2025-06-08), captions read. https://www.youtube.com/watch?v=63dlu-iYvwY
+- [AU] Tips and tricks of buying a used car | Today Show Australia — TODAY (2026-08-09), no captions. https://www.youtube.com/watch?v=P_j56lg7w4M
+- [UK] ADVICE FROM A CAR DEALER: 4 ways to check a vehicle's history before buying it — Max The Van Dealer (2023-08-25), no captions. https://www.youtube.com/watch?v=NTOVpWu-2nQ
+- [US] How to Avoid a Bad Car Deal: Pro Mechanic's Inspection Tips — OrtoTech Garage (2024-12-11), captions read. https://www.youtube.com/watch?v=QrdbnVD4DiY
+- [US] Car Maintenance Schedule Explained: Avoid Costly Repairs & Stay Safe — Street Survival - Advanced Driving (2026-03-05), captions read. https://www.youtube.com/watch?v=Q56ocDAXN8Y
+- [UK] Older Drivers: Don't Buy a Used car You've Seen This MOT Data — Keith Ollerton (2026-12-01), no captions. https://www.youtube.com/watch?v=antBXpGIKvg
+- [US] The Pre-Purchase Inspection: What to Ask a Mechanic (Used Car Check) — Check Before You Buy (2026-11-04), no captions. https://www.youtube.com/watch?v=whpnZPpLoo4
+- [US] Used Car Inspection- 6 Tips from a 25-Year Car Dealer (Save Thousands) — Motory Group Joplin (2026-10-13), captions read. https://www.youtube.com/watch?v=UXiiNkD6fxU
+- [skipped] How to Check a Used Car Before Buying – Mechanic’s Inspection Tips https://www.youtube.com/watch?v=yyq8A3Mb198
+- [skipped] Key things to check when viewing a used car – expert advice from the RAC https://www.youtube.com/watch?v=oX6VV2aNSaw
+- [skipped] Check a Used Car Before You Buy – Free MOT History + £9.99 Full Check | DealerMargin https://www.youtube.com/watch?v=MY4dzi-6aXM
+- [skipped] How to buy a car in Nigeria? Watch this‼️@GeartalksbyCarisma https://www.youtube.com/watch?v=bZmlsEWS6NU

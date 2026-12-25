@@ -1,0 +1,3 @@
+# Pharmacy — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Pharmacy** (`/workspace/country-research/pharmacy/`). Covers drug regulators, prescription vs. OTC schedules, generic substitution, and price-saving programs per country. Educational only — always confirm dosing and drug interactions with a licensed pharmacist or prescriber; unverified local copay caps are marked `unverified`.

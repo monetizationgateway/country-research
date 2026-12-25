@@ -1,0 +1,12 @@
+# Therapy — Europe, UK & Russia Crisis Lines & Pathways Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** Crisis: **NHS 111 (option 2 for mental health)**, **Samaritans (116 123)**, **Shout (text 85258)**, **999** emergency. Free public therapy in England via **NHS Talking Therapies** (formerly IAPT — you can **self-refer directly online** without waiting for a GP appointment!). Critical UK credential check: *"Counsellor"* and *"Psychotherapist"* are NOT legally protected titles in the UK — ALWAYS verify voluntary accreditation on **BACP**, **UKCP**, **BABCP** (CBT), or statutory **HCPC** (Practitioner Psychologists)!
+- **Ireland:** Crisis: **Samaritans (116 123)**, **Pieta (1800 247 247)**, **Text 50808**. Public pathway: GP referral to **HSE Counselling in Primary Care (CIPC)** (free for Medical Card holders); verify private therapists via **IACP**, **IAHIP**, or **PSI**.
+
+## Western, Central & Northern Europe
+- **Germany:** Crisis: **TelefonSeelsorge (0800 111 0 111 / 0800 111 0 222)**. Statutory *GKV* covers approved psychotherapy (**CBT, Psychodynamic, Psychoanalytic, Systemic**) by *Approbierte Psychotherapeuten* — call **116 117** for mandatory initial *Psychotherapeutische Sprechstunde*; if no *Kassensitz* therapist is available, ask about the ***Kostenerstattungsverfahren*** (reimbursement for private licensed therapists!).
+- **France:** Crisis: **3114** (24/7 national suicide prevention). ***Mon Soutien Psy*** reimburses up to **12 sessions/year** with partnered psychologists (direct access without GP referral!). Verify ADELI/RPPS registration.
+- **Netherlands:** Crisis: **113 Zelfmoordpreventie (113 / 0800-0113)**. Pathway starts at your GP (*Huisarts* + *POH-GGZ* free practice nurse) → referral to *Basis-GGZ* or *Gespecialiseerde GGZ* covered under basic health insurance (*eigen risico* applies).
+- **Spain (024), Italy (1522/Telefono Amico), Switzerland (143 *Die Dargebotene Hand*; basic insurance covers *Anordnungsmodell* psychological psychotherapy with doctor prescription!), Sweden (90101 Mind / 1177 Vårdguiden):** Verify statutory licensing before paying private coaches; local wait times are `unverified`.
+- **Russia:** Emergency psychological help (EMERCOM +7 495 989-50-50); verify clinical psychologist/psychiatrist medical credentials.

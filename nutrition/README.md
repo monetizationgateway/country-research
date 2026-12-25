@@ -1,0 +1,3 @@
+# Nutrition — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Nutrition** (`/workspace/country-research/nutrition/`). Covers official national food-safety & labeling agencies, regulated dietitian credentials (vs. unregulated "nutritionists"), and allergen-labeling laws per country. Educational only — consult a registered dietitian or physician for medical nutrition therapy; unverified local fee ranges are marked `unverified`.

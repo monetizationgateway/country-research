@@ -1,0 +1,10 @@
+# Vacation — Americas Travel Rights & Logistics Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** **US DOT** automatic cash-refund rules (https://www.transportation.gov/airconsumer) entitle passengers to prompt cash refunds (not just vouchers!) for canceled or significantly delayed/changed flights (≥3 hrs domestic / ≥6 hrs international) if they decline rebooking, plus refunds for significantly delayed checked bags. Entry for visa-exempt travelers requires **ESTA** (official `esta.cbp.dhs.gov` only — avoid $100+ scam sites!). Tipping 15%–20% at sit-down restaurants is standard; emergency number **911**; standalone travel medical insurance is critical for international visitors due to US hospital costs.
+- **Canada:** **APPR** (Air Passenger Protection Regulations, CTA) mandates compensation up to CAD 1,000 for large-airline delays/cancellations within carrier control (verify current CTA update status). Visa-exempt air travelers need **eTA** (CAD 7 on `canada.ca`). Watch Parks Canada Discovery Pass reservations for Banff/Jasper in summer!
+- **Mexico:** Tourists complete FMM (automated at major airports; keep receipt if issued) and check state-specific visitor taxes (e.g., Quintana Roo Visitax). Use official authorized airport taxis/Uber/ADO buses, decline Dynamic Currency Conversion (DCC) at ATMs, and check official travel advisories by state.
+
+## South America
+- **Brazil:** **ANAC Resolution 400** mandates airline meals/hotel/rebooking assistance during delays; check e-visa reciprocity requirements for US/CA/AU citizens (verify live on official Brazilian consulate portal!). Cashless cards/Pix are widely accepted in major cities; watch peak Carnival/New Year pricing.
+- **Argentina, Chile, Colombia, Peru & Other South American nations:** Book Machu Picchu circuits/Inca Trail and Patagonia Torres del Paine refugios **4–6 months ahead**; watch high-altitude acclimatization (Cusco/La Paz/Quito). Exact local tourist-tax fees for smaller South American destinations are `unverified`.

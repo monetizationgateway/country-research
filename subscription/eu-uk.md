@@ -1,0 +1,16 @@
+# Subscription — Europe, UK & Russia Consumer Law Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** **Digital Markets, Competition and Consumers Act 2024 (DMCCA)** (subscription-contract provisions enforced by **CMA**, https://www.gov.uk/government/organisations/competition-and-markets-authority — verify exact commencement dates for reminder-notice rules) introduces mandatory pre-contract summaries, periodic renewal reminders, easy exit, and 14-day cooling-off rights on renewals/trials. **Direct Debit Guarantee** gives immediate bank refunds for unauthorized/erroneous Direct Debits, and UK banks must cancel **Continuous Payment Authorities (CPAs)** on request under FCA rules!
+- **Ireland:** **CCPC** (https://www.ccpc.ie/) enforces EU Consumer Rights Directive 14-day cooling-off rules and SEPA Direct Debit 8-week unconditional refund rights (13 months for unauthorized debits).
+
+## Western, Central & Northern Europe
+- **Germany:** **Fair Consumer Contracts Act (*Gesetz für faire Verbraucherverträge*, BGB § 309/§ 312k)** is Europe's strongest subscription law: (1) mandatory two-click ***Kündigungsbutton*** ("Cancel Contract Here") on every B2C subscription website, and (2) after an initial fixed term (max 2 years), silent renewals can ONLY convert to **indefinite monthly contracts cancellable with 1 month's notice** (no more sneaky 12-month auto-lock-ins!).
+- **France:** **Loi Chatel** + **Loi Pouvoir d'Achat (2022/2023)** mandate a **3-click online cancellation button** (*résiliation en 3 clics*) for any contract that can be concluded online, plus mandatory written renewal reminders 1–3 months before tacit renewal (if the provider fails to send it, you can cancel free at any time!). Enforced by **DGCCRF**.
+- **Netherlands:** **Wet Van Dam** prohibits silent 12-month renewals on consumer subscriptions — after the initial term, contracts roll month-to-month (max 1 month notice); enforced by **ACM**.
+- **Spain:** **LGDCU** enforces 14-day withdrawal rights and transparent renewal consent (enforced by regional consumer offices).
+- **Italy:** **AGCM** (Autorità Garante della Concorrenza e del Mercato) actively fines dark-pattern subscription traps and enforces Consumer Code withdrawal/cancellation rights.
+- **Switzerland:** Swiss **UWG** (Unfair Competition Act) & Code of Obligations govern unfair renewal clauses; note Switzerland does NOT have a general EU-style 14-day online cooling-off right (verify contract terms carefully before subscribing).
+- **Sweden:** **Konsumentverket** enforces Swedish Distance Contracts Act (14-day withdrawal) and strict marketing/renewal transparency.
+- **Poland, Portugal, Greece & Other EU/EEA:** Covered by EU **Consumer Rights Directive** (14-day withdrawal, unless you explicitly waive it for immediate digital-content delivery), **Unfair Commercial Practices Directive**, and **SEPA Direct Debit** 8-week no-questions-asked refund right. National notice-period nuances for smaller EU states are `unverified`.
+- **Russia:** Consumer Rights Protection Law (Article 32) allows consumers to cancel service contracts at any time paying only actual incurred costs; international SaaS/card billing faces payment restrictions.

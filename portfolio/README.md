@@ -1,0 +1,3 @@
+# Portfolio — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Portfolio** (`/workspace/country-research/portfolio/`). Covers tax-advantaged retirement/investment wrappers, sovereign inflation-linked bonds, and cross-border ETF domicile rules per country. Educational only — verify current-year contribution caps on official tax portals; unverified figures are marked `unverified`.

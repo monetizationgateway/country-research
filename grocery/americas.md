@@ -1,0 +1,10 @@
+# Grocery — Americas Unit Pricing, Stores & Food-Waste Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Check shelf **unit-price tags** ($/oz or $/lb — mandatory in ~19 states + DC, voluntary elsewhere; watch inconsistent units like $/oz vs. $/lb on the same shelf!). Value leaders: **Aldi, Lidl, WinCo, Trader Joe's, Costco/Sam's Club** (bulk staples only if you actually finish them!), plus local ethnic/international markets (huge savings on spices, rice, legumes, produce!). Food-safety date rule (**USDA FSIS**, https://www.fsis.usda.gov/): except infant formula, *"Best if Used By"* / *"Sell By"* are **quality dates, NOT safety expiration dates**! Food-waste apps: **Too Good To Go**, **Flashfood**. Low-income support: **SNAP / WIC** (many farmers' markets offer **Double Up Food Bucks**!).
+- **Canada:** Compare across discount banners (**No Frills, Food Basics, FreshCo, Maxi, Super C, Giant Tiger, Costco**) using **Flipp** (weekly flyer price-matching at stores that honor price-match!). Watch **GST/HST exemption** on basic groceries vs. taxable snacks/prepared foods; **Flashfood** & **Too Good To Go** operate widely.
+- **Mexico:** Combine municipal ***Mercados / Tianguis*** (freshest, cheapest produce, tortillas, legumes) with discount chains (**Bodega Aurrera, Tiendas 3B, Chedraui, Soriana**); check **PROFECO *Quién es Quién en los Precios*** weekly basket tracker!
+
+## South America
+- **Brazil:** *Atacarejos* (wholesale-retail hybrids like **Assaí, Atacadão, Mix Mateus**) + neighborhood *Feiras Livres* (especially the *"hora da xepa"* end-of-market produce discounts!) beat traditional supermarkets by 15%–30%.
+- **Argentina, Chile, Colombia, Peru:** Municipal *ferias libres* / wholesale markets (*La Vega*, *Corabastos*) + hard-discounters (**D1 / Ara** in Colombia, **Tiendas Mass** in Peru!) cut staple costs sharply; exact local monthly basket figures are `unverified`.

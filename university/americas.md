@@ -1,0 +1,10 @@
+# University — Americas Graduate & PhD Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Research **PhD** programs at reputable US universities should be **fully funded** (tuition remission + health insurance + teaching/research assistantship [TA/RA] or fellowship stipend — never self-fund a research PhD!). Master's/MBA/JD/MD programs are predominantly tuition-funded (compare net ROI, merit scholarships, and federal Grad PLUS / Direct Unsubsidized loan terms via https://studentaid.gov/ — verify current federal graduate-loan cap legislation!). Major deadlines: **Dec 1–15** for Fall PhD entry; GRE/GMAT increasingly optional (verify per department). Post-study work: **OPT** (12 months, +24-month STEM extension).
+- **Canada:** Strong research Master's (**MSc/MASc**) & PhD funding via **Tri-Agency** scholarships (NSERC, SSHRC, CIHR) + supervisor grants + TAships; course-based Master's are usually self-funded. International students must verify **PAL** (Provincial Attestation Letter) exemptions (Master's/PhD exemptions apply — check IRCC live!) and **PGWP** (Post-Graduation Work Permit) eligibility.
+- **Mexico:** Public research universities (UNAM, IPN, CINVESTAV, UAM) offer low-cost/tuition-free postgraduate programs and **SECIHTI** (formerly CONAHCYT) national research scholarships (verify current eligibility for international applicants).
+
+## South America
+- **Brazil:** Public federal/state universities (USP, UNICAMP, UFRJ) charge **zero tuition** for Master's/PhD programs, with **CAPES** and **CNPq** stipends (plus FAPESP in São Paulo).
+- **Chile (ANID scholarships), Argentina (CONICET / UBA), Colombia (Minciencias / Colfuturo), Peru:** Strong public research tiers exist; outbound funding often pairs national loan-scholarships with foreign tuition waivers. Current stipend values are `unverified`.

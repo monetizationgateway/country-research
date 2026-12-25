@@ -1,0 +1,48 @@
+# Hotel — YouTube review log (checked 2026-12-25)
+
+Reviewed 44 unique videos; 43 passed filters.
+
+- [JP] Staying at a Traditional Japanese Inn | Ryokan & Onsen Etiquette — Japan Guide (2020-08-18), no captions. https://www.youtube.com/watch?v=FdYiNdI2kPE
+- [JP] Where to Stay in Tokyo Japan: 5 Best Areas + How to Book Hotels — Kensho Quest (2024-07-13), no captions. https://www.youtube.com/watch?v=E0lKcUoLCCo
+- [UK] Where to Book a Hotel in LONDON — Suitcase Monkey (2025-04-05), captions read. https://www.youtube.com/watch?v=e-LZG4fDf5g
+- [UK] How to find CHEAP HOTEL deals (4 easy hotel booking tips to slash your bill) — Project Untethered (2022-06-01), no captions. https://www.youtube.com/watch?v=YnjGt8YVJxU
+- [FR] Where to Stay in Tokyo? 🌸 15 Tips & Booking Guide for Hotels in Japan — Solo Travel POV (2025-05-08), captions read. https://www.youtube.com/watch?v=RlNdKkRjj-w
+- [TH] 🇹🇭 Thailand For Beginners: The Complete Guide To Your First Visit (2026) — Cal (2026-06-29), no captions. https://www.youtube.com/watch?v=LwGWv22ZsHc
+- [UK] How to Spot a BAD Hotel in 60 Seconds (Before You Book!) — Wolters World (2026-03-21), captions read. https://www.youtube.com/watch?v=JzYIyrKb-Xk
+- [US] Types of rooms in hotels / Name of hotel rooms — G for Growth (2020-05-04), no captions. https://www.youtube.com/watch?v=S7GMNFoClZw
+- [US] The 7 Levels of Hotel Suites Explained In 10 Minutes — RexyBreaksItDown (2026-05-15), captions read. https://www.youtube.com/watch?v=0BMMWdOJvVk
+- [US] Types of Hotel Rooms/different types of guestrooms in hotel/Hotel room types/Hotel Front Office — Hospitality Broadcast (2021-02-25), no captions. https://www.youtube.com/watch?v=DSccIFWbFTE
+- [US] I Tested Every Hotel Loyalty Programme. The Difference Is Huge. — MilesAhead (2026-07-12), no captions. https://www.youtube.com/watch?v=F2QxKbpYEJU
+- [US] Best Hotel Rewards Program: DON'T PICK WRONG!! — Points Advisor (2023-08-25), captions read. https://www.youtube.com/watch?v=0g2emsBjgVI
+- [US] Why IHG Is The Most UNDERRATED Hotel Program — Spencer Johnson (2026-06-01), no captions. https://www.youtube.com/watch?v=JRwZe-y0HyI
+- [US] What is a Resort Fee and Do You Have to Pay It? — Yellow Productions (2019-07-12), no captions. https://www.youtube.com/watch?v=WiVXwljpRXc
+- [US] Ranking Hotel Loyalty Programs Which One Is Best For You — Grounded Life Retirement Travel (2024-04-10), captions read. https://www.youtube.com/watch?v=WgYRGHKzRD8
+- [UK] New Trick to Find CHEAP HOTEL Deals | Easy Hotel Booking Tips — Project Untethered (2024-05-18), no captions. https://www.youtube.com/watch?v=fyjUUUP3LIc
+- [AE] Save Money on Hotel Bookings: Dubai — Trekking Munchie (2021-11-09), no captions. https://www.youtube.com/watch?v=xM9eukJ5c8c
+- [US] Las Vegas Resort Fees EXPLAINED: And How to Avoid Them! — Yellow Productions (2026-02-27), no captions. https://www.youtube.com/watch?v=PMKdLYSbl2o
+- [IN] Hotel Booking में ये गलती मत करना | Best Hotel Booking App in 2026 | How to book best hotel online — Support For Success24 (2026-01-29), captions read. https://www.youtube.com/watch?v=_qsbmZ2x5Sg
+- [US] CHEAPEST International *HOTEL* Booking GUIDE | STOP Overpaying for Hotels, Hostels & Airbnb ✈️🤯 — DustySuitcases (2026-10-04), no captions. https://www.youtube.com/watch?v=9oSnFVlFGzE
+- [AE] DUBAI യിൽ എങ്ങനെ HOTEL ROOM book ചെയ്യണം..... #dubailfe #hotel #uae — AR Mallu Couple (2025-07-18), captions read. https://www.youtube.com/watch?v=QPLpbQU39C4
+- [BR] Como economizar na reserva de hotel? — Melhores Destinos (2025-11-28), no captions. https://www.youtube.com/watch?v=KsKIxi8QkVY
+- [US] Hotel Room Types | Quick & Simple Hotel Vocabulary | 🇬🇧 — Love British English (2024-09-13), captions read. https://www.youtube.com/watch?v=clUhdBdofVA
+- [BR] Booking é confiável para reservar hotel? 6 cuidados que evitam dor de cabeça — Canal Quero Viajar (2026-01-29), no captions. https://www.youtube.com/watch?v=C7RrcF3pKNI
+- [US] Explained: How to Beat Resort Fees — NBC Bay Area (2022-05-18), no captions. https://www.youtube.com/watch?v=SrQ4-8H17F0
+- [US] How to Save Big Cash on Booking Hotels — hotukdeals (2022-05-05), captions read. https://www.youtube.com/watch?v=RLQ1iUK4cNQ
+- [JP] How To Book Ryokans for Cheaper | Budgeting Travel In Japan — Richard Fang - Travel Reviews and Guides in Asia (2024-10-26), captions read. https://www.youtube.com/watch?v=NB8hiY9M050
+- [TH] You find best way to book hotels/resorts in Thailand! Best site book accommodation in Thailand — Thailand vs. Globe (2025-06-22), captions read. https://www.youtube.com/watch?v=lgReiZuX0BU
+- [IN] Cheapest Hotel Booking Apps in India 🏨 | 4 Best Apps to Book Cheap Hotels — Fickle Mind (2026-11-01), no captions. https://www.youtube.com/watch?v=9aYbFiVtIUs
+- [US] 10 Hotel Booking Tricks I Actually Use — Ranjit's Helpful Videos (2026-09-02), captions read. https://www.youtube.com/watch?v=WgMyQoFG7ww
+- [US] 7 Las Vegas Hotels Still Charging $0 Resort Fee in 2026 — U.S Peak (2026-06-30), no captions. https://www.youtube.com/watch?v=cTFismfNVcQ
+- [US] How to Save Money When Booking Hotels | NerdWallet — NerdWallet (2022-10-18), no captions. https://www.youtube.com/watch?v=WqPcq-2bL_o
+- [US] How To SAVE MONEY When Booking A Hotel 🏨 — Couple Thinks (2023-01-22), captions read. https://www.youtube.com/watch?v=qSUPAKDrwyQ
+- [TH] Thailand Travel Important Information| How To Book Hotels, Rt-pcr, Insurance? |  Poori Jankari — Vinayvlogs (2021-11-25), captions read. https://www.youtube.com/watch?v=I2zOobczF9s
+- [US] 8 Tips To Save Money When Booking A Hotel — The Hotel Catchers (2021-08-30), captions read. https://www.youtube.com/watch?v=h911l1Lknr0
+- [AE] Dubai Hotel Room Types Explained | Which Room Should You Book? — Namaste Dubai (2026-11-06), captions read. https://www.youtube.com/watch?v=NbaJNq8Sz9U
+- [US] How to save money when booking a hotel room - Top Tip — The Boostly Podcast (2016-09-30), captions read. https://www.youtube.com/watch?v=3RZ4ay5wTJE
+- [US] How To Get Cheap Hotel Rooms | Hotel Booking Tips That Save Us Hundreds — The Fun Chasers! (2026-08-01), no captions. https://www.youtube.com/watch?v=sAJcy-uu7MA
+- [US] Save on Luxury: How We Book Nice Hotels for Less — Chris+Melissa (2026-06-21), no captions. https://www.youtube.com/watch?v=oBR6cjvdVe8
+- [US] Hotel Booking Hacks: 8 Genius Ways to Save Big on Your Next Stay — Savvy Voyager (2025-06-10), no captions. https://www.youtube.com/watch?v=6Ylbq9mVpg8
+- [US] Every Type of Hotel Room Explained — TYPE Explainer (2026-12-01), captions read. https://www.youtube.com/watch?v=QJXyNED6NAY
+- [JP] Ryokan vs Hotel in Japan: What's the Difference & Which Should You Book? — Japan everyday wonders (2026-11-12), no captions. https://www.youtube.com/watch?v=JYdGYXsGe98
+- [US] I Tested How to Fight Resort Fees: Here’s What Happened — On The Earth (2026-12-20), no captions. https://www.youtube.com/watch?v=IryKt3hZApc
+- [skipped] Top Hotel Reward Programs That Can Save You the Most Money https://www.youtube.com/watch?v=7GlYJaH8XtU

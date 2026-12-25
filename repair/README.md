@@ -1,0 +1,3 @@
+# Repair — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Repair** (`/workspace/country-research/repair/`). Covers licensed-trade legal boundaries (electrical, gas, plumbing), Right-to-Repair statutes, and home/auto contractor licensing checks per country. Never bypass safety cutoffs or do unlicensed gas/mains-electrical work; unverified local municipal permit fees are marked `unverified`.

@@ -1,0 +1,10 @@
+# Property — Americas Title, Closing & Transfer Tax Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Closings run through title/escrow companies or closing attorneys (varies by state); **Owner's Title Insurance** protects against hidden liens/forged prior deeds, and **CFPB Loan Estimate / Closing Disclosure** (https://www.consumerfinance.gov/) standardizes mortgage closing costs (typically 2%–5% buyer, 6%–8% seller incl. commissions — note post-2024 NAR settlement rules require explicit written buyer-broker fee agreements!). Budget for county property taxes, HOA special assessments/reserve studies, and state/county transfer taxes.
+- **Canada:** Provincial Land Titles systems (Torrens in Western Canada / Ontario Land Registry). **Federal Prohibition on the Purchase of Residential Property by Non-Canadians** (extended through Jan 1, 2027 — verify current exemptions!) restricts non-citizens/non-PRs; provincial **Land Transfer Tax** (plus Toronto double municipal LTT, BC Foreign Buyer Tax, and federal/provincial Underused Housing/Speculation taxes) adds significant closing cost.
+- **Mexico:** Closings require a Mexican ***Notario Público*** (government-appointed legal officer). Foreigners buying within the **Restricted Zone** (50 km of coast / 100 km of borders) must hold title via a bank trust (***Fideicomiso***) or Mexican corporation — never buy *Ejido* (communal agrarian) land without full verified privatization (*Dominio Pleno*)!
+
+## South America
+- **Brazil:** Verify the ***Matrícula Atualizada*** (official property registry extract) and *Certidões Negativas* (tax/labor/lawsuit clearance certificates for the seller!) before signing the *Escritura Pública* at a *Cartório* and paying municipal **ITBI** transfer tax (typically 2%–3%).
+- **Chile, Colombia, Argentina, Peru & Other South American nations:** Always verify clean title at the public *Conservador de Bienes Raíces* (Chile) / *Oficina de Registro de Instrumentos Públicos* (Colombia) / *SUNARP* (Peru) with an independent attorney; current municipal transfer-tax rates for smaller states are `unverified`.

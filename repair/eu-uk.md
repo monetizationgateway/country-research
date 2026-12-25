@@ -1,0 +1,12 @@
+# Repair — Europe, UK & Russia Safety, Trades & Right-to-Repair Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** **Strict statutory trade boundaries:** Any work on gas boilers, hobs, or flues MUST be done by a **Gas Safe Register** engineer (https://www.gassaferegister.co.uk/ — criminal offense otherwise!); notifiable electrical work (new circuits, consumer units, bathrooms) requires **Part P** Building Regulations compliance via a NICEIC/NAPIT registered electrician! **UK Ecodesign Right to Repair** requires appliance makers to supply spare parts for 7–10 years for washers, dishwashers, fridges, and TVs.
+- **Ireland:** Gas work strictly requires an **RGII** Registered Gas Installer; electrical work strictly requires a **Safe Electric (RECI)** contractor!
+
+## Western, Central & Northern Europe
+- **EU-Wide Right to Repair (Directive 2024/1799 + Ecodesign):** Member states are implementing the EU **Right to Repair Directive** (transposition deadline July 2026 — extends the legal guarantee by **+12 months** when a consumer chooses repair over replacement, mandates accessible spare parts/manuals, and launches a European Repair Platform!), alongside **EU Battery Regulation** (user-replaceable portable batteries from 2027) and the EU Smartphone/Tablet Repairability Energy Label!
+- **Germany:** Gas/water/mains-electrical work requires licensed *Meisterbetrieb* trades; **Repair Bonus** (*Reparaturbonus*) subsidies exist in select *Bundesländer* (e.g., Berlin, Thuringia, Saxony — check live funding!).
+- **France:** World-leading **Repairability / Durability Index** (*Indice de réparabilité / durabilité* 0–10 score printed on phones, laptops, TVs, washers!) + national ***Bonus Réparation*** (€15–€60 instant discount at QualiRépar-certified repair shops!).
+- **Austria:** Popular national ***Reparaturbonus*** voucher program (verify current funding round); **Netherlands, Spain, Italy, Switzerland, Sweden, Poland, Portugal, Greece:** Certified electricians/gas installers mandatory for mains/gas work; municipal permit fees for smaller states are `unverified`.
+- **Russia:** Licensed gas service providers (*Mosgaz* / regional *Gorgaz*) are mandatory for apartment gas equipment.

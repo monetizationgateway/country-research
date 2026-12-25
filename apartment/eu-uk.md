@@ -1,0 +1,16 @@
+# Apartment — Europe, UK & Russia Tenant Rights Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** In **England**, deposits MUST be protected in a government-approved **Tenancy Deposit Scheme (TDS / DPS / MyDeposits)** within 30 days (capped at 5 weeks' rent if annual rent <£50k), letting-agent tenant fees are banned (Tenant Fees Act 2019), and the **Renters' Rights Act** abolishes Section 21 "no-fault" evictions (verify exact commencement dates on GOV.UK!). **Scotland** uses open-ended Private Residential Tenancies (PRTs); **Wales** uses Occupation Contracts.
+- **Ireland:** **Residential Tenancies Board (RTB)** (https://www.rtb.ie/) mandates tenancy registration, enforces **Rent Pressure Zone (RPZ)** annual increase caps (verify current RPZ legislation), and provides dispute mediation/adjudication.
+
+## Western, Central & Northern Europe
+- **Germany:** Strong statutory tenant protection (BGB): indefinite leases are standard, security deposit (*Kaution*) is strictly capped at **3 months' cold rent** (*Kaltmiete*) payable in 3 monthly installments, landlords MUST sign the ***Wohnungsgeberbestätigung*** for city registration (*Anmeldung*), and major cities enforce *Mietpreisbremse* rent caps.
+- **France:** Standard 3-year unfurnished / 1-year furnished leases (*Loi ALUR*), deposit capped at 1 month's rent (unfurnished) or 2 months (furnished), mandatory ***État des lieux*** (move-in/out condition report), rent-control caps (*encadrement des loyers*) in Paris/Lyon/etc., and winter eviction moratorium (*trêve hivernale* Nov 1–Mar 31).
+- **Netherlands:** **Huurcommissie** (Rent Tribunal) enforces the strict **WWS points system** (expanded under the Affordable Rent Act / *Wet betaalbare huur* to mid-market rentals!) and caps security deposits at 2 months' base rent; temporary 2-year contracts were largely abolished in July 2024.
+- **Spain:** **LAU** (Urban Leasing Law) guarantees minimum 5-year tenant renewal rights (7 years if landlord is a company), 1-month statutory deposit (*fianza*) deposited with the regional housing agency, and landlord-paid agency fees on long-term residential leases.
+- **Italy:** Standard 4+4 (free-market) or 3+2 (agreed-rent *canone concordato*) registered contracts (*Agenzia delle Entrate*); max 3-month deposit.
+- **Switzerland:** Tenants can challenge excessive initial rents before the cantonal *Schlichtungsbehörde* within 30 days of moving in; deposits (max 3 months) MUST be held in a blocked bank account in the **tenant's name**!
+- **Sweden:** Strict distinction between regulated first-hand (*förstahandskontrakt*) and permission-required sublet (*andrahandskontrakt*) leases — overcharged subtenants can claim retroactive rent refunds via *Hyresnämnden*!
+- **Poland, Portugal, Greece & Other EU/EEA:** Standard written contracts + statutory notice periods apply; local municipal registration and deposit-return rules for smaller EU states are `unverified`.
+- **Russia:** Civil Code Chapter 35 governs residential leases (*договор найма*); verify owner title extract (EGRN) before paying any deposit.

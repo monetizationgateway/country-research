@@ -1,0 +1,13 @@
+# Contract — Europe, UK & Russia Contract Law Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** English & Welsh contract law (distinct from Scots law, which does not require consideration!) enforces freedom of contract for B2B agreements, while **Unfair Contract Terms Act 1977 (UCTA)** bans excluding liability for death/personal injury caused by negligence, and **Consumer Rights Act 2015** voids unfair B2C boilerplate. Post-termination **restrictive covenants** (non-competes/non-solicits) are void as restraint of trade unless narrowly tailored to protect a legitimate business interest (duration, geography, scope). E-signatures are valid under Electronic Communications Act 2000 (deeds require witnessing rules).
+- **Ireland:** Common-law contract principles + **Consumer Rights Act 2022** (unfair B2C terms) + **EU eIDAS** electronic signatures.
+
+## Western, Central & Northern Europe
+- **EU-Wide Framework:** **eIDAS Regulation** recognizes Simple, Advanced (AdES), and **Qualified Electronic Signatures (QES)** (QES equals a handwritten signature across all EU states!). **Unfair Contract Terms Directive (93/13/EEC)** voids hidden/imbalanced B2C clauses across the EU.
+- **Germany:** **BGB** strictly polices standard form terms (**AGB-Kontrolle**, §§ 305–310 — even in B2B contracts, shocking or overbroad boilerplate liability/auto-renewal clauses can be void!). Post-employment non-competes (*Wettbewerbsverbot*, HGB §§ 74ff.) are **void** unless the employer pays **≥50% of total last compensation** (*Karenzentschädigung*) for the entire restricted period (max 2 years)!
+- **France:** Civil Code enforces good faith; post-employment non-competes (*clause de non-concurrence*) are **void** unless limited in time/space, necessary for legitimate business interests, AND paired with **financial compensation** (*contrepartie financière*)!
+- **Netherlands:** Civil Code (*Burgerlijk Wetboek*); non-competes in fixed-term employment contracts are generally invalid unless justified by a written compelling business interest (*zwaarwegend bedrijfsbelang*).
+- **Spain, Italy, Switzerland, Sweden, Poland, Portugal, Greece:** Spain & Italy similarly require financial compensation for binding employee non-competes; Switzerland (Code of Obligations Art. 340) requires written form and limits scope/duration (usually ≤3 yrs). Local small-claims caps for smaller EU states are `unverified`.
+- **Russia:** Civil Code governs commercial contracts; mandatory Russian-language / sanctioned-party compliance checks apply to cross-border deals.

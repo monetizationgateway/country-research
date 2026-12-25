@@ -1,0 +1,10 @@
+# Repair — Americas Licensed Trades & Right-to-Repair Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Contractor licensing is **state-level** (verify active license, bond, and Workers' Comp/General Liability insurance on state boards like CA CSLB, FL DBPR, TX TDLR before paying a deposit!). **Permits** are legally required for structural, roof, HVAC replacement, main electrical panel, and water-heater/plumbing-line changes (unpermitted work voids insurance and surfaces at resale!). **Right to Repair:** State laws in **California (SB 244)**, **New York**, **Minnesota**, **Oregon**, and **Colorado** require OEMs to provide parts, manuals, and diagnostic tools for covered electronics/appliances (verify exact covered categories).
+- **Canada:** Provincial Red Seal / trade authorities (**ESA** in Ontario strictly governs electrical permits & licensed ECRA/ESA electricians; **Technical Safety BC** governs gas/electrical in BC!). **Bill C-244 & C-294** (enacted Nov 2024) amended Canada's Copyright Act to legalize circumventing digital locks (TPM) for diagnosis, maintenance, and repair!
+- **Mexico:** Verify licensed *gasero* / electrical technicians for LP-gas tank/regulator safety (mandatory pressure/leak checks); local municipal construction-permit fees are `unverified`.
+
+## South America
+- **Brazil:** Major structural/electrical/plumbing renovations inside condos require an **ART** (Engineer) or **RRT** (Architect) under **ABNT NBR 16280** before building management grants work authorization! Consumer Defense Code (CDC) requires manufacturers to maintain spare parts for a reasonable period even after discontinuing a model.
+- **Argentina, Chile, Colombia, Peru & Other South American nations:** Certified gas-fitter registration (*Gasista Matriculado* in Argentina; *SEC* installer in Chile!) is strictly required for gas lines/boilers; exact local trade-permit fees are `unverified`.

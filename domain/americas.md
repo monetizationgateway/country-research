@@ -1,0 +1,14 @@
+# Domain — Americas ccTLD & Trademark Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States (`.us`, `.gov`, `.edu`):** Registry Services (GoDaddy Registry) operates `.us` under strict **US Nexus Requirements** (US citizen/permanent resident, US-incorporated entity, or bona fide US presence; WHOIS privacy is prohibited on `.us` by NTIA policy). `.gov` is restricted to verified US government bodies via CISA (`get.gov`); `.edu` is restricted to accredited US post-secondary institutions via EDUCAUSE. Trademark clearance: USPTO TESS/Trademark Search (https://www.uspto.gov/trademarks/search) and ACPA (15 U.S.C. § 1125(d)) anti-cybersquatting remedies.
+- **Canada (`.ca`):** **CIRA** (https://www.cira.ca/) enforces **Canadian Presence Requirements (CPR)** — registrants must be Canadian citizens, permanent residents, Canadian corporations, or holders of a Canadian registered trademark matching the exact domain string. Disputes follow CIRA's **CDRP** (similar to UDRP, tailored to Canadian rights). Individual/non-corporate WHOIS is redacted by default.
+- **Mexico (`.mx`, `.com.mx`):** **Registry .MX (NIC Mexico)** allows open global registration for `.mx` and `.com.mx` without local nexus; `.org.mx` and `.gob.mx` have entity restrictions. Trademark clearance via **IMPI**; disputes use LDRP (Local Dispute Resolution Policy). Current-year registrar VAT/IVA treatment is `unverified` — check registrar checkout.
+
+## South America
+- **Brazil (`.br`, `.com.br`):** **Registro.br (NIC.br)** requires a Brazilian **CPF** (individual tax ID) or **CNPJ** (company tax ID), or a local legal representative/trustee for foreign entities. Disputes follow **SACI-Adm**. DNS configuration must pass Registro.br's authoritative nameserver check before delegation completes.
+- **Argentina (`.ar`, `.com.ar`):** **NIC Argentina** manages `.ar` and `.com.ar` via the TAD (Trámites a Distancia) portal; local CUIT/CUIL or foreign registration procedure applies (current foreign-registrant workflow details `unverified` — verify on nic.ar).
+- **Chile (`.cl`):** **NIC Chile** offers open global registration for `.cl` with no local residency requirement; disputes use NIC Chile's local arbitration panel.
+- **Colombia (`.co`):** **Registry .CO** operates `.co` globally with no local nexus requirement (popular with startups) and follows standard ICANN **UDRP**; verify renewal pricing carefully as `.co` renewals are typically 2–3× `.com`.
+- **Peru (`.pe`, `.com.pe`):** **NIC.pe** allows open registration for `.pe` and `.com.pe` with local dispute policy; current-year retail pricing `unverified`.
+- **Other South American nations (Uruguay `.uy`, Ecuador `.ec`, Bolivia `.bo`, Paraguay `.py`, Venezuela `.ve`, Guyana `.gy`, Suriname `.sr`):** Local nexus rules, trustee needs, and current renewal fees are `unverified` here — verify directly with the national NIC before registering.

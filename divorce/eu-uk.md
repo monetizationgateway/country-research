@@ -1,0 +1,12 @@
+# Divorce (Peacemaker) — Europe, UK & Russia Counseling, Mediation & Safety Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** **Safety First:** National Domestic Abuse Helpline **0808 2000 247** (24/7 free, Refuge) / Men's Advice Line **0808 801 0327**. **Marriage & Couples Counseling:** **Relate** (https://www.relate.org.uk/ — largest UK relationship-counseling charity!), **Tavistock Relationships**, **BACP / UKCP / COSRT** accredited couples therapists. **Peacemaking Mediation:** **Family Mediation Council (FMC)** + UK **Family Mediation Voucher Scheme** (government contribution toward child-focused mediation) and the mandatory 20-week reflection period built into England/Wales no-fault law to give space for calm decisions!
+- **Ireland:** **Safety:** Women's Aid **1800 341 900**. **Counseling & Mediation:** **Accord** (subsidized marriage & relationship counseling nationwide!), **Relationships Ireland**, and the **FREE Legal Aid Board Family Mediation Service** (open to all couples regardless of income!).
+
+## Western, Central & Northern Europe
+- **Germany:** **Safety:** *Hilfetelefon* **116 016** (18 languages, 24/7). **FREE Marriage & Family Counseling:** Municipal & charity ***Ehe-, Familien- und Lebensberatungsstellen*** (Caritas, Diakonie, Pro Familia) offer confidential, free or donation-based couples counseling nationwide!
+- **France:** **Safety:** **3919**. **Counseling & Mediation:** State-certified *Conseillers conjugaux et familiaux* (ANCCEF) and subsidized *Médiateurs familiaux* (CAF sliding scale based on income!).
+- **Netherlands:** **Safety:** *Veilig Thuis* **0800-2000**. Accredited **EFT-Nederland** couples therapists and **MfN-register** family mediators.
+- **Switzerland (*Paarberatung* cantonal subsidized centers!), Sweden (*Familjerådgivning* — municipal law guarantees low-cost couples counseling in every municipality!), Spain (016 safety line), Italy (1522 + free *Consultori Familiari*!), Poland, Portugal, Greece:** Municipal/community family counseling centers provide low-cost peacemaking support; private session rates are `unverified`.
+- **Russia:** Regional crisis/family-support centers & licensed family psychologists (*семейный психолог*).

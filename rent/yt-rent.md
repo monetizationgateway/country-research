@@ -1,0 +1,54 @@
+# Rent — YouTube review log (checked 2026-12-25)
+
+50 unique videos reviewed. Region tags come from the search query, not necessarily the video origin.
+
+- [US] Don't Get SCREWED on a Car Lease | 3 GOLDEN RULES to Negotiate a Car Lease — CarEdge (2023-09-12) https://www.youtube.com/watch?v=Um8lSLwqUbQ
+- [US] Is This a Good Lease Deal? (Former Dealer Explains) — CarEdge (2022-01-31) https://www.youtube.com/watch?v=P4MUtq7arCM
+- [US] Renting an Apartment for the First Time — Practical Personal Finance (2021-04-05) https://www.youtube.com/watch?v=ORutIfxU8KM
+- [US] 5 Ways To Rent An Apartment EVEN IF You Have Bad Credit or Have an Eviction on Your Record — Sean Rakidzich (2019-08-30) https://www.youtube.com/watch?v=BuCfb4SQNyA
+- [US] the ultimate moving out CHECKLIST 📦: girl talk, budgeting & planning 💸🏡 — Party Of 1 Podcast (2025-04-19) https://www.youtube.com/watch?v=d65Z83CH0GY
+- [US] 7 ILLEGAL RENTAL AGREEMENT CLAUSES THAT COULD MAKE YOUR LEASE UNENFORCEABLE — Attorney Robert Flessas (2019-11-19) https://www.youtube.com/watch?v=LFaMdi-zwpQ
+- [US] First Apartment Things To Know! expenses, checklist, search process — Hannah Ashton (2022-07-06) https://www.youtube.com/watch?v=rBCZ4yMT3zE
+- [US] Your First Apartment Checklist - The Essentials — Brownie (2025-08-26) https://www.youtube.com/watch?v=uEokzZSLElI
+- [US] Everything You Need To Know About Renting Your First Apartment: A Beginner's Guide — Step (2024-11-28) https://www.youtube.com/watch?v=q5aXFIJLxXo
+- [US] Typical Commercial Lease Terms That Everyone Should Know — Tyler Cauble (2021-05-13) https://www.youtube.com/watch?v=UQ3pI-g4fMg
+- [US] Renting a House For the First Time — Practical Personal Finance (2020-06-15) https://www.youtube.com/watch?v=_CeFaVcpGb0
+- [US] Top 20 Questions to Ask When Touring an Apartment — Adulting Shouldn't Suck (2022-08-09) https://www.youtube.com/watch?v=AiWPFwGNB3w
+- [AU] Moving to Australia: How to RENT A HOUSE (Complete Guide UPDATED) — Living Simply Australia (2025-05-07) https://www.youtube.com/watch?v=gxvfK2qivp4
+- [AE] How to Rent an Apartment in Dubai 🇦🇪 - FULL GUIDE — Tuomas (2024-10-12) https://www.youtube.com/watch?v=q7VzjINkdew
+- [IN] 10 Things You Must Know Before Renting An Apartment | Things To Check Before Renting A Flat in India — Her Fab Way (2019-01-04) https://www.youtube.com/watch?v=fave0rRt5N4
+- [US] How Much Rent Can You REALLY Afford to Pay? (By Income Level) — Charlie Chang (2023-09-25) https://www.youtube.com/watch?v=IWJ4nSKXo9k
+- [UK] What renters and landlords need to know about UK's Renters' Rights Act — Channel 4 News (2026-04-30) https://www.youtube.com/watch?v=IYwVLtPTwUc
+- [DE] MIETVERTRAG - 10 Dinge, auf die man beim Mietvertrag achten sollte. — UPGEKLÄRT - Was du in der Schule nicht lernst! (2022-03-24) https://www.youtube.com/watch?v=o6aB6AgLqHg
+- [US] Don't Get SCREWED on a Car Lease in 2026 — sirmoneymoves (2025-12-10) https://www.youtube.com/watch?v=-nk3q8szq5Y
+- [UK] Renters' Rights Act: What are the new rules for renters and landlords? — ITV News (2025-11-14) https://www.youtube.com/watch?v=Hog9I0U-1ac
+- [US] How Much Rent You Can ACTUALLY Afford (By Paycheck) — Money with Aidan (2026-04-20) https://www.youtube.com/watch?v=UVfFmRBeNMc
+- [ZA] Essential South African Rental Property Laws for Landlords — Financial Bunny (2024-10-28) https://www.youtube.com/watch?v=2Gs9Q3W3d6o
+- [IN] Rental Income पर Tax बचाने का नया तरीका । Wife बच्चों के नाम पर Rent Agreement बनाये ? | — Expert CA Sachin (Financial Education) (2025-09-01) https://www.youtube.com/watch?v=ivNAm5qn_OY
+- [US] First Time Renter Advice | 7 Tips For Renting Your First Apartment — Adulting Shouldn't Suck (2022-10-11) https://www.youtube.com/watch?v=Il_NszF6cQE
+- [DE] Mietvertrag: Was müssen Sie beachten, wenn Sie vermieten? 📝 — ImmoScout24 (2020-09-28) https://www.youtube.com/watch?v=7Wc3K78jqU4
+- [US] 10 Questions To Ask Your Landlord Before You Sign Your Next Lease | Clever Girl Finance — Clever Girl Finance (2021-08-15) https://www.youtube.com/watch?v=gHNPgA-44SY
+- [NG] How To Manage Shortlet Apartments | 4 Tips To Give Your Renters The Best Experience 💯 — The Nigerian Realtor (2023-01-11) https://www.youtube.com/watch?v=kEAFXImRAws
+- [CA] WATCH THIS Before Going To Landlord Tenant Board in Canada — Property Hustlers (2025-03-21) https://www.youtube.com/watch?v=EzXFw1Crka4
+- [US] My Top Tips for 1st Time Renters | 🏠 — Personal Finance with Leila - Debt Over It (2021-11-19) https://www.youtube.com/watch?v=UIwnu6ACReQ
+- [IN] NRIs Alert! New Rent Control Act Changes Everything for Your Indian Property! — AKT Associates- The NRI Tax Desk (2026-01-09) https://www.youtube.com/watch?v=XHCq6yxwxCk
+- [ZA] The Economics of Renting Forever in South Africa — Money with Thabo (2026-12-22) https://www.youtube.com/watch?v=qVg1wLU_5JE
+- [IN] Checklist for rental agreement for NRI renting out their property in India | NRI Money with Alok — Alok Dubey, CFP® (2024-09-11) https://www.youtube.com/watch?v=YExXne9Ls2c
+- [US] How Much Rent You Can ACTUALLY Afford (By Paycheck) — Sparky (2026-05-27) https://www.youtube.com/watch?v=_-AgkWy1VmI
+- [CA] Mold & Unsafe Apartments: Tenant Rights Explained — Law by Niki (2025-10-01) https://www.youtube.com/watch?v=EJlA6ceSfVM
+- [AE] How to Rent an Apartment in Dubai 2026 | Everything You NEED To Know! — Vince | UAE Investments & Setup (2025-10-16) https://www.youtube.com/watch?v=2HtAMnc8DBk
+- [US] Security Deposit (2025) | California Tenant Law — California Tenant Law (2025-11-15) https://www.youtube.com/watch?v=X4jNxmSgIE4
+- [CA] Rental Housing in Quebec: Know Your Rights as a Tenant — Éducaloi (2025-07-31) https://www.youtube.com/watch?v=XMJ1dMlRyUw
+- [DE] 💡🔎 Mietvertrag prüfen – Was Mieter vor der Unterschrift beachten sollten! 🏡✨ — Stengel Immobilienservice (2025-02-26) https://www.youtube.com/watch?v=WZ2tZ2T5Tk4
+- [US] Landlord vs. Tenant: Winning Your Security Deposit Dispute — Daily Law, PLLC (2025-11-20) https://www.youtube.com/watch?v=7V5c0S21k5s
+- [AU] Victoria’s New Rental Bond Law: What Landlords Need to Know Right Now — PositiveRealEstateTV (2025-10-21) https://www.youtube.com/watch?v=y32OKN2rMEc
+- [AU] Realestate 88 explains: What You Need to Know about Breaking your Lease — Realestate 88 Perth (2025-06-17) https://www.youtube.com/watch?v=X-RDAiHFO_8
+- [US] How Much Can a Landlord Charge for a Security Deposit in California? (2026 Law) — Christina Wade | California Landlord Help (2026-06-26) https://www.youtube.com/watch?v=4RO2LEUnPOY
+- [NG] Tips to Renting Your First or Any Apartment in Nigeria: A Guide for Newcomers — Amy Tasha (2024-08-11) https://www.youtube.com/watch?v=4obYSSbyoIM
+- [US] Calif. Security Deposits: Rights & Responsibilities of Landlords & Tenants — San Diego Law Library (2023-02-23) https://www.youtube.com/watch?v=86vh9BUvAeo
+- [US] Arizona Landlord Laws - Residential Security Deposit Laws Explained — Blue Fox Properties (2026-04-09) https://www.youtube.com/watch?v=SoCz98HqZmQ
+- [UK] What is Tenancy Deposit Scheme? | Real Estate | Property News | UK Property Market News — UK Property Market News (2024-08-29) https://www.youtube.com/watch?v=_WKhVmx6KHA
+- [UK] UK Tenancy Deposit Disputes 2026: Fair Wear & Tear Rules — Cost Saver UK (2026-10-26) https://www.youtube.com/watch?v=JHwBCWHnVd4
+- [US] How Much Should I Be Spending On Rent? — The Ramsey Show Highlights (2019-03-01) https://www.youtube.com/watch?v=um4Bpbz-Muw
+- [AU] Tenant advocates push for a bond transfer system to help vulnerable renters | ABC News — ABC News (Australia) (2022-10-18) https://www.youtube.com/watch?v=XrKfh3Otgzs
+- [UK] How to Legally Protect a Tenant’s Deposit (And What Happens If You Don’t) | UK Landlord Guide — Chelmsford Property Channel (2025-06-04) https://www.youtube.com/watch?v=yrDRlUqLSZU

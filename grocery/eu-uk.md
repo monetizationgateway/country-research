@@ -1,0 +1,12 @@
+# Grocery — Europe, UK & Russia Unit Pricing & Discounters Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** **Price Marking Order** mandates clear **unit pricing** (per kg / per litre / per 100g) on shelves! Hard discounters (**Aldi, Lidl**) lead basket price; major supermarkets (**Tesco Clubcard, Sainsbury's Nectar, Asda, Morrisons**) run **two-tier loyalty pricing** (never pay non-member shelf price if shopping there!). Watch **FSA** date labels: **"Use By"** = strict food safety (do not eat past date, freeze *before* date!); **"Best Before"** = quality only (safe past date if smells/looks fine!). Food-waste apps: **Too Good To Go**, **Olio**, yellow-sticker evening markdowns (~6–8 PM!).
+- **Ireland:** **CCPC** enforces mandatory unit pricing; **Aldi, Lidl, Dunnes Stores** (money-off vouchers!), **SuperValu, Tesco** + **Too Good To Go**.
+
+## Western, Central & Northern Europe
+- **EU-Wide Rule (Directive 98/6/EC):** **Mandatory unit pricing (€/kg or €/L)** across ALL EU member states — the single fastest way to defeat shrinkflation and compare store brands vs. name brands!
+- **Germany:** World capital of hard discounters (**Aldi Nord/Süd, Lidl, Penny, Netto, Norma**) — store-brand (*Eigenmarken* like *ja!*, *Gut & Günstig*) match brand-name staples at 30%–50% less! Remember **Pfand** bottle deposit (€0.25 single-use / €0.08–€0.15 reusable — return empties to *Pfandautomat*!).
+- **France:** Compare hypermarkets (**E.Leclerc, Intermarché, Auchan, Carrefour**) + **Lidl/Aldi** + weekly outdoor *marchés*; France legally requires large supermarkets to donate unsold edible food and has massive **Too Good To Go / Phenix** adoption!
+- **Netherlands (Lidl, Aldi, Dirk, Jumbo, Albert Heijn *Bonus* promos + *statiegeld* bottle deposit), Spain (Mercadona *Hacendado* own-brand, Lidl, Dia, municipal *mercados*), Italy (Eurospin, Lidl, Esselunga, neighborhood *mercati rionali*), Switzerland (Denner, Aldi Suisse, Lidl Schweiz, Migros *M-Budget*, Coop *Prix Garantie*), Sweden (Willys, Lidl, ICA Basic, Matsmart/Motatos surplus delivery!):** Local weekly basket averages are `unverified`.
+- **Russia:** Hard discounters (Svetofor, Chizhik, Pyaterochka, Magnit) + regional farmers' markets.

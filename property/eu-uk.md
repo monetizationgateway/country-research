@@ -1,0 +1,15 @@
+# Property — Europe, UK & Russia Conveyancing & Stamp Duty Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** Title verified via **HM Land Registry** (England/Wales) or Registers of Scotland. Crucial distinction: **Freehold** vs. **Leasehold** (audit remaining lease years — <80 years triggers costly marriage-value extension — plus ground rent, escalating service charges, and cladding/EWS1 safety!). Taxes: **SDLT** (England/NI — note April 2025 threshold reversion + 5% additional-property surcharge & 2% non-resident surcharge), **LBTT** (Scotland), **LTT** (Wales). Use **RICS Level 2/3 Home Survey**, never just the lender's basic valuation!
+- **Ireland:** Conveyancing via solicitor + **Tailte Éireann** (Land Registry); **Stamp Duty** (1% up to €1M, 2% above €1M, higher rates for bulk purchases — verify current Revenue.ie bands) + mandatory **BER** energy rating.
+
+## Western, Central & Northern Europe
+- **Germany:** Closings strictly require a German ***Notar*** and entry in the ***Grundbuch*** (land register). High buyer closing costs (typically **9%–12%**: *Grunderwerbsteuer* 3.5%–6.5% by *Bundesland* + notary/registry ~2% + split *Makler* broker fee).
+- **France:** Closings run via a French ***Notaire***; mandatory ***DDT*** diagnostic pack (energy DPE, lead, asbestos, termites, electrical/gas) + **10-day cooling-off period** after signing *Compromis de Vente*. Buyer *frais de notaire* (mostly transfer tax) run ~7%–8% on existing homes (~2%–3% new-build).
+- **Netherlands:** Notary transfer + *Kadaster* registration; *Overdrachtsbelasting* (transfer tax: 0% qualifying young first-time buyers up to statutory cap, 2% owner-occupiers, 10.4% investors — verify current Belastingdienst rate!).
+- **Spain:** Independent lawyer (never rely solely on the seller's agent!) + *Notario* + *Registro de la Propiedad* (*Nota Simple* check for hidden debts/illegal builds!). Buyer taxes: **ITP** (6%–10% resale, varies by region) or **10% IVA + AJD** (new-build); **NIE** tax number required.
+- **Italy:** *Notaio* + *Catasto* conformity check (verify building permits match floor plan — *abusi edilizi* block mortgages/resales!); favorable *Prima Casa* 2% registration tax vs. 9% second-home tax (calculated on cadastral value).
+- **Switzerland:** Strict **Lex Koller** restricts residential purchases by non-resident foreigners (cantonal quotas in tourist zones only); cantonal notary + *Grundbuch*.
+- **Sweden (Bostadsrätt co-op association debt check is critical!), Poland, Portugal (IMT + Stamp Duty; verify current Non-Habitual/Golden Visa rules), Greece (ENFIA + 3.09% transfer tax):** Verify local notary fees and municipal debt clearance certificates before deposit (`unverified` for smaller EU states).
+- **Russia:** Rosreestr (EGRN) title registration; verify sanctions and currency-transfer restrictions before any cross-border transaction.

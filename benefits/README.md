@@ -1,0 +1,3 @@
+# Benefits — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Benefits** (`/workspace/country-research/benefits/`). Covers workplace benefits, statutory leave, retirement schemes, and public social-safety-net programs per country. All annual caps, thresholds, and rates change yearly — verify current-year official portals before claiming; unverified local thresholds are marked `unverified`.

@@ -1,0 +1,3 @@
+# University — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **University** (`/workspace/country-research/university/`). Covers graduate/postgraduate admissions (Master's, PhD, MBA, professional degrees), tuition/funding models, degree recognition, and post-study work routes per country. Always verify live deadlines and stipend rates on official university portals; unverified items are marked `unverified`.

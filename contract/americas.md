@@ -1,0 +1,10 @@
+# Contract — Americas Contract Law & Enforceability Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Common-law formation (offer, acceptance, consideration, mutual assent) for services/real estate vs. **UCC Article 2** for sale of goods; **ESIGN Act** & **UETA** make electronic signatures legally binding for most commercial contracts (excluding wills, certain family/real-estate deeds). **Non-competes are strictly state-law governed:** virtually banned in **California, Minnesota, North Dakota, and Oklahoma**, and subject to high salary floors/notice rules in WA, CO, OR, IL, MA, DC (note the FTC's 2024 federal non-compete ban was set aside in federal court — always check your state statute!).
+- **Canada:** Common law across 9 provinces/territories vs. **Civil Code of Québec (CCQ)** in Quebec (no separate "consideration" requirement in Quebec, and strict French-language contract rules under Charter of the French Language!). **Ontario** banned most employee non-competes (ESA, with executive/business-sale exceptions). Critical Canadian employment-contract trap: a single invalid termination clause violating provincial ESA minimums can void the entire clause, entitling a dismissed employee to far larger **common-law reasonable notice**!
+- **Mexico:** Federal & State Civil/Commercial Codes; e-signatures via NOM-151 / *e.firma* carry enhanced evidentiary weight; strict **Federal Labor Law (LFT)** restricts non-competes and mandates statutory severance for unjustified dismissal.
+
+## South America
+- **Brazil:** Civil Code (Law 10.406/2002) & **ICP-Brasil** digital signatures (standard e-signatures also widely recognized under MP 2.200-2/2001 & Law 14.063/2020); strict labor-law protections (CLT) limit abusive post-employment non-competes unless compensated and narrow.
+- **Argentina, Chile, Colombia, Peru & Other South American nations:** Civil-code systems enforce good-faith obligations and statutory consumer/labor protections that override boilerplate waivers; exact small-claims court limits are `unverified`.

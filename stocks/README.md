@@ -1,0 +1,3 @@
+# Stocks — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Stocks** (`/workspace/country-research/stocks/`). Covers market regulators, investor-protection schemes, tax-advantaged equity accounts, and withholding/dividend rules per country. Educational only — verify current-year tax brackets and broker licenses on official portals; unverified items are marked `unverified`.

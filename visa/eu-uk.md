@@ -1,0 +1,10 @@
+# Visa — Europe, UK & Russia Short-Stay & Schengen Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** **UK Standard Visitor Visa** (6 months, non-working; applied via `gov.uk` + TLScontact/VFS biometrics) for visa nationals; **UK ETA** (Electronic Travel Authorisation via official UK ETA app / `gov.uk`) for visa-exempt nationals (verify live fee & nationality rollout!). **Direct Airside Transit Visa (DATV)** applies to certain nationalities even without passing UK border control!
+- **Ireland:** Separate from BOTH UK and Schengen! Check if eligible for the **Short Stay Visa Waiver Programme** or **British-Irish Visa Scheme (BIVS)** (for Indian/Chinese nationals holding endorsed UK/IE visit visas) on `irishimmigration.ie`.
+
+## Western, Central & Northern Europe
+- **Schengen Area (29 Countries):** Uniform **Type C Short-Stay Visa** governed by the strict **90/180-day rolling rule** (use the official European Commission Schengen Short-Stay Calculator!). **Jurisdiction Rule:** Apply ONLY to the embassy/consulate of your **Main Destination** (most nights spent) — or **First Port of Entry** ONLY if nights are equal across countries (applying to the "easiest" embassy without matching itinerary = "visa shopping" refusal!). Mandatory **€30,000 Schengen travel medical insurance** covering all member states + repatriation. Track **EES** (biometric border) and **ETIAS** launch status on `travel-europe.europa.eu`.
+- **Germany, France, Spain, Italy, Netherlands, Switzerland, Sweden, Poland, Portugal, Greece:** All apply Schengen Type C rules via official outsourced VACs (VFS Global, TLScontact, BLS — book appointments 2–3 months ahead in peak summer!).
+- **Russia:** Unified **e-Visa** (16 days) available for ~55 eligible nationalities via `electronic-visa.kdmid.ru`; others require embassy invitation (*voucher*) + paper visa. Check home-country travel advisories before applying.

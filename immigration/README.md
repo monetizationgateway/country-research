@@ -1,0 +1,3 @@
+# Immigration — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Immigration** (`/workspace/country-research/immigration/`). Covers official work-permit pathways, permanent-residency points systems, citizenship timelines, and regulated-advisor registries per country. Educational only — NOT legal advice; always verify live rules on official government portals and use ONLY licensed/regulated immigration lawyers or advisors; unverified fees are marked `unverified`.

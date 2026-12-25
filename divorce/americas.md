@@ -1,0 +1,10 @@
+# Divorce (Peacemaker) — Americas Counseling, Mediation & Safety Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** **Safety First:** National Domestic Violence Hotline **1-800-799-7233** (text START to 88788, https://www.thehotline.org/). **Marriage & Couples Counseling Directories:** **AAMFT** (American Association for Marriage and Family Therapy), **ICEEFT** (Emotionally Focused Therapy — gold-standard attachment couples therapy!), and **Gottman Referral Network** (research-backed communication & repair tools). **Peacemaking Mediation:** Community Dispute Resolution Centers & **APFM** (Academy of Professional Family Mediators) offer low-cost voluntary mediation to lower conflict and protect children.
+- **Canada:** **Safety:** ShelterSafe.ca & **988** crisis line. **Couples Counseling & Mediation:** **CAMFT** (Canadian Association for Marriage and Family Therapy), **Family Mediation Canada (FMC)**, and provincial **Family Justice Centres** (which offer free/sliding-scale parenting-after-conflict & mediation services!).
+- **Mexico:** **Safety:** 911 / *Línea Mujeres* / *Red Nacional de Refugios*. Public **DIF** centers offer accessible family counseling and mediation alongside licensed private family therapists (*terapia familiar sistémica*).
+
+## South America
+- **Brazil:** **Safety:** **Ligue 180** (24/7 Women's Support Hotline). **Peacemaking & Mediation:** **CEJUSC** (Judicial Centers for Consensual Conflict Resolution) provide **free** court-affiliated family mediation and conciliation workshops before adversarial conflict escalates; verify licensed family psychologists via **CRP**.
+- **Argentina (144 safety line), Chile (1455; mandatory pre-court family mediation centers!), Colombia (155; *Comisarías de Familia* & *Centros de Conciliación*), Peru (Línea 100):** Public mediation/conciliation services are widely built into family systems; private therapy fees are `unverified`.

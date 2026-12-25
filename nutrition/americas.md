@@ -1,0 +1,10 @@
+# Nutrition — Americas Labeling, Allergens & Dietitian Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** **FDA** (https://www.fda.gov/food) & **USDA** enforce Nutrition Facts labels (mandatory **Added Sugars** line!) and **9 Major Food Allergens** (milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and **sesame** added under FASTER Act!). **Credential rule:** **RD / RDN** (Registered Dietitian Nutritionist) is the nationally accredited medical credential — *"nutritionist"* is unregulated in many US states! Remember **dietary supplements are NOT FDA-approved for safety or efficacy before sale** — look for third-party **USP** or **NSF** verification seals!
+- **Canada:** **Health Canada** & **CFIA** enforce Nutrition Facts tables, mandatory **Front-of-Package (FOP) magnifying-glass warning symbols** for foods high in saturated fat, sugars, or sodium (effective Jan 1, 2026!), and **11 priority allergens** (adds **mustard** & **sulphites**!). Regulated title: **Registered Dietitian (RD)** (provincial colleges).
+- **Mexico:** **COFEPRIS / NOM-051** enforces prominent black octagonal **Front-of-Pack warning seals** (*Exceso Calorías / Azúcares / Sodio / Grasas Saturadas / Trans*) plus warnings for non-caloric sweeteners/caffeine in children's products!
+
+## South America
+- **Brazil:** **ANVISA** enforces black magnifying-glass front-of-pack warning labels (*Alto em Açúcar Adicionado / Gordura Saturada / Sódio*) and promotes the world-renowned **Brazilian Dietary Guidelines** (built on NOVA whole-food vs. ultra-processed food groups!). Regulated credential: *Nutricionista* (CRN).
+- **Chile (pioneer of black octagonal warning seals!), Argentina, Colombia, Peru:** All enforce mandatory front-of-pack octagonal excess-nutrient warning labels; exact local dietitian fee tables are `unverified`.

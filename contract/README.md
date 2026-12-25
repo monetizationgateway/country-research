@@ -1,0 +1,3 @@
+# Contract — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Contract** (`/workspace/country-research/contract/`). Covers contract formation, electronic signatures, non-compete enforceability, and small-claims dispute limits per country. Educational only, NOT legal advice — consult a licensed local attorney before signing high-stakes agreements; unverified local filing caps are marked `unverified`.

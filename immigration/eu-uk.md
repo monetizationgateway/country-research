@@ -1,0 +1,14 @@
+# Immigration — Europe, UK & Russia Work & PR Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** Agency: **UKVI / Home Office** (https://www.gov.uk/browse/visas-immigration). Core routes: **Skilled Worker Visa** (requires licensed UK sponsor + Certificate of Sponsorship + salary threshold — verify live 2025/2026 minimum salary & Immigration Health Surcharge [IHS] on gov.uk!), **Global Talent Visa** (no sponsor needed, fast 3-yr ILR!), **Health and Care Worker**, **Graduate Route**, **Family/Spouse Visa**. Settlement (**ILR**): typically **5 years** (3 yrs Global Talent); citizenship 12 months after ILR (immediate if married to British citizen). Verify advisors on **IAA (formerly OISC)** or **SRA**!
+- **Ireland:** **Critical Skills Employment Permit (CSEP)** (fast-track **2-year** path to **Stamp 4** open work residency — no sponsor needed after 2 yrs!) vs. General Employment Permit; citizenship after **5 years** reckonable residence!
+
+## Western, Central & Northern Europe
+- **EU Blue Card (Directive 2021/1883):** High-skilled work permit across 25 EU states (not Denmark/Ireland) with lower salary thresholds for shortage/recent-grad roles and EU-wide mobility rights!
+- **Germany:** **EU Blue Card** (fast PR *Niederlassungserlaubnis* in **21 months** with B1 German or **27 months** with A1!), **Chancenkarte (Opportunity Card)** points-based job-seeker visa, and **modernized 2024 Citizenship Law** (naturalization after **5 years**, or **3 years** for special integration + C1 German, WITH **dual citizenship permitted**!).
+- **France:** *Passeport Talent* (4-yr multi-year permit for skilled hires, founders, researchers), *Salarié*, *Profession Libérale*; citizenship after 5 yrs (2 yrs with French Master's!).
+- **Netherlands:** **Highly Skilled Migrant (*Kennismigrant*)** via IND-recognized sponsor (watch current **30% ruling** tax-exemption taper rules!) + **DAFT** (US–Dutch Friendship Treaty for US entrepreneurs); PR/citizenship at 5 yrs (note strict Dutch dual-citizenship renunciation rules!).
+- **Spain:** **Digital Nomad Visa** (Startup Law — remote workers for non-Spanish firms, tax-favorable Beckham Law option!), Highly Qualified Professional (*PAC*); citizenship normally 10 yrs, **FAST-TRACK 2 YEARS** for citizens of Ibero-American countries, Philippines, Andorra, Equatorial Guinea, Portugal, and Sephardic Jews!
+- **Portugal (D7 passive income, D8 digital nomad — 5-year residency path to citizenship, verify latest AIMA/residency clock rules!), Italy, Switzerland (strict non-EU B-permit quotas!), Sweden (4-yr work → PR):** Exact current minimum salary thresholds per EU state change every Jan 1 — verify live (`unverified`).
+- **Russia:** Work permit / HQS (Highly Qualified Specialist) / TRP / VNZh tracks; verify sanctions and home-country advisories.

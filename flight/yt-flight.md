@@ -1,0 +1,49 @@
+# Flight — YouTube review log (checked 2026-12-25)
+
+Reviewed 45 unique videos; 41 passed filters.
+
+- [US] How to Pick a Great Airline Seat — Howcast (2008-10-17), captions read. https://www.youtube.com/watch?v=UXhy6QZZJbw
+- [US] NEW TSA Carry-On Rules You NEED to Know in 2026 — Portable Professional (Travel Tips with Megan) (2025-01-05), captions read. https://www.youtube.com/watch?v=j-Ga-v5kCSc
+- [US] BEST Plane Seats Revealed (and which to avoid at all costs!) — Portable Professional (Travel Tips with Megan) (2023-10-29), captions read. https://www.youtube.com/watch?v=VslV_lj9-SM
+- [US] NEW Carry-On RULES for 2026 (Don't Get Caught at TSA!) | Airport NOW — Airport NOW (2025-12-11), captions read. https://www.youtube.com/watch?v=KuM993LEeIU
+- [US] How to Take Advantage of the Airline Carry-On Loophole No One Talks About — Aly Smalls (2025-07-27), no captions. https://www.youtube.com/watch?v=8wR-KiYqdIE
+- [AE] Airlines HATE This Business Class Trick (Save 90%) — Jordan Bishop (2025-04-19), captions read. https://www.youtube.com/watch?v=oTnkP-pPbCg
+- [AU] How to BOOK CHEAP FLIGHTS (Tricks that ACTUALLY work) — Project Untethered (2023-05-20), captions read. https://www.youtube.com/watch?v=6HxyXcUlXSw
+- [US] BEST Airplane Seats in Economy | Where to sit on a plane in 2024 — Portable Professional (Travel Tips with Megan) (2022-06-19), no captions. https://www.youtube.com/watch?v=kjNmp17AkPg
+- [IN] You’re Overpaying for Flights (Here’s How to Stop) — Away Together w/ Nik and Allie (2026-01-17), no captions. https://www.youtube.com/watch?v=sUr3nHhVerA
+- [IN] How to book Flight Ticket, Web Checkin & Free Window Seat LIVE BOOKING |  FULL PROCESS — Happiest Life by Akshat (2023-07-12), captions read. https://www.youtube.com/watch?v=5Kds5aDHkP0
+- [US] How to Use Google Flights Like a Pro! (STOP OVERPAYING) — The Travel Coaches (2025-06-08), captions read. https://www.youtube.com/watch?v=h9sHhxsGPS0
+- [AU] How to Book Cheap Flights Online in 2026 (5 tricks that ACTUALLY work!) — Portable Professional (Travel Tips with Megan) (2024-09-01), captions read. https://www.youtube.com/watch?v=-WFqzZ5m_BY
+- [US] FLIGHT CANCELLED or DELAYED? Don’t get screwed! | Flight delay compensation rights you NEED to know — Project Untethered (2022-07-23), no captions. https://www.youtube.com/watch?v=py0L_GmPMnk
+- [US] How to Book CHEAP FLIGHTS in 2025 (Best Travel Hacks) — Mark Reese (2025-02-18), captions read. https://www.youtube.com/watch?v=pwAzKnHARao
+- [US] How to get cheap flight tickets in 2026? | 5 Cheap flight booking tricks — VPNpro (2026-05-16), no captions. https://www.youtube.com/watch?v=Qefr84Qc4mU
+- [US] How to Find CHEAP FLIGHTS with GOOGLE FLIGHTS in 2026 — Yellow Productions (2025-11-06), no captions. https://www.youtube.com/watch?v=2cQf9O92X7Q
+- [US] How to Get the Best Flight Deals (and Save Thousands!) | Travel Tips — DennisBunnik Travels (2026-10-11), no captions. https://www.youtube.com/watch?v=KCyUhhaRncM
+- [US] Inside Secrets of Travel Agents: How to Book Flights for Less — Travel Agent Certification, Coaching & Community (2023-10-31), no captions. https://www.youtube.com/watch?v=ntki0yqSTxw
+- [EU] Martin Lewis Explains How Flight Compensation Works | This Morning — This Morning (2018-05-21), captions read. https://www.youtube.com/watch?v=LCyuOOJxhZ4
+- [JP] Japan 2026: You’re Wasting Money On Japan Flights  (Booking Tips) — Ninja Monkey Japan (2026-02-27), captions read. https://www.youtube.com/watch?v=HQDrePXDheM
+- [AE] I Booked a $500 Flight to the Middle East 🇦🇪 Worth it?! — Travel For Phoebe (2026-06-07), captions read. https://www.youtube.com/watch?v=JVILFMbro9c
+- [EU] How I got 600€ for a delayed flight (Step by Step) - EC261 Compensation — Maggi Fuchs (2024-02-09), captions read. https://www.youtube.com/watch?v=FFX-qYaczIU
+- [UK] EU261 - The Complete Guide.  Plus my experience of making a claim... — Matt's Planet (2023-08-06), no captions. https://www.youtube.com/watch?v=wzNLMu31TK4
+- [US] Flight Delays & Cancellations: How to Claim What You’re Owed | This Morning — This Morning (2025-08-25), captions read. https://www.youtube.com/watch?v=877HkFZ7Vg0
+- [US] United Airlines New Baggage Fees & Size Limits 2026 — Travel Knowledge Hub (2026-06-05), no captions. https://www.youtube.com/watch?v=iCPB5CpA87A
+- [US] American Airlines Baggage Policy Explained: Carry-On, Checked Bags & Fees — Travel & Beyond (2026-05-27), no captions. https://www.youtube.com/watch?v=3-T9RMD740o
+- [AU] Top 5 Airline Booking Tips for International Flights — Ask An Expat (2025-06-11), captions read. https://www.youtube.com/watch?v=Sr7vwBdI6rU
+- [US] Best travel hacks 2026 | How to find cheap flights & MORE! — Cybernews Reviews (2026-07-15), captions read. https://www.youtube.com/watch?v=XbPtotbpVM0
+- [CA] Incoming air passenger rights detailed ahead of new law — CBC News: The National (2019-05-25), captions read. https://www.youtube.com/watch?v=AZgCMmKn7Lo
+- [BR] ATRASO EM VOO - DICAS, INFORMAÇÕES E DIREITOS - INDENIZAÇÃO POR DANO MORAL? SAIBA MAIS. — Gabriel Couto - Advogado (2024-05-20), no captions. https://www.youtube.com/watch?v=qMr2oOgfGWc
+- [BR] O voo atrasou? Saiba seus direitos quando o VOO ATRASA ou é CANCELADO — Me Julga - Cíntia Brunelli (2026-05-12), no captions. https://www.youtube.com/watch?v=0PuwKk4hocQ
+- [US] How Seniors Are Getting $300 Seat Upgrades for Free (Airline Hacks They Don’t Tell You) — Fly Smarter (2025-09-28), captions read. https://www.youtube.com/watch?v=MJvnCvqFo0c
+- [US] EU Passenger Rights: Delayed or Cancelled Flights — IaM (2022-10-17), no captions. https://www.youtube.com/watch?v=IaSHYLfB0Qo
+- [US] Holiday flight canceled? Know your rights as a passenger — KHOU 11 (2026-12-23), captions read. https://www.youtube.com/watch?v=xSEho4wU1ho
+- [IN] How to Book Cheapest Flight Tickets in India | 7 Smart Tips to Save Money — Anup Giri (2026-12-14), no captions. https://www.youtube.com/watch?v=PB1Pb1Q-Jz0
+- [US] Kenya Airways Baggage Allowance 2026 ✈️ Carry-On & Checked Baggage Rules Explained — Flights Assistance (2026-08-02), no captions. https://www.youtube.com/watch?v=CEjnryb5hpg
+- [US] Flight Delays & Cancellations: Know Your Passenger Rights | New York Living — PIX11 NY (2026-09-18), captions read. https://www.youtube.com/watch?v=0WN_OpCZmKQ
+- [CA] Flight Delayed or Canceled in Canada? Your APPR Rights Explained | Passenger Rights 101, Lesson 8 — Chasing Memories (2026-10-22), no captions. https://www.youtube.com/watch?v=GC55zQTOYkY
+- [EU] The Reality Check: EU261 Flight Compensation Explained (What Airlines Don't Tell You) — AQuietWork (2026-07-30), captions read. https://www.youtube.com/watch?v=YOpYMFko4fQ
+- [UK] UK261 Explained: Flight Delay Compensation in the UK (Up to £520) | Passenger Rights 101, Lesson 7 — Chasing Memories (2026-10-22), no captions. https://www.youtube.com/watch?v=_KSznEYwn2c
+- [UK] Flight Delayed? You Could Be Owed Up to £520 (UK261 Explained) — Can They Do That? UK (2026-12-14), no captions. https://www.youtube.com/watch?v=rWjjMc3E5uo
+- [skipped] Flight Delayed or Canceled? Here's When You're Owed a Refund https://www.youtube.com/watch?v=h8aQRBGU_G8
+- [skipped] Air Passenger Rights in the UK (UK261 EXPLAINED) https://www.youtube.com/watch?v=lWU6pZ0nkp4
+- [skipped] Air Passenger Rights in Canada (APPR EXPLAINED) https://www.youtube.com/watch?v=25Y4wfu_8Gk
+- [skipped] How to Book Cheap Flights: The Ultimate Overseas Ticketing Guide for Affordable Japan Travel https://www.youtube.com/watch?v=psxPIfrLn04

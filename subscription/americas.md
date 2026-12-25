@@ -1,0 +1,13 @@
+# Subscription — Americas Consumer Law & Billing Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Federal **ROSCA** (Restore Online Shoppers' Confidence Act, enforced by **FTC**, https://www.ftc.gov/) requires clear upfront disclosure of recurring terms, express informed consent, and a simple cancellation mechanism (note: check current legal status of the FTC's 2024 Click-to-Cancel rule, which faced federal appellate litigation). State auto-renewal laws (**California ARL** — amended effective July 2025 with stricter affirmative consent, annual reminders, and click-to-cancel parity — plus New York, Illinois, Colorado, and Virginia) impose strong cancellation rights. Card dispute rights: **Fair Credit Billing Act (FCBA)** (60-day billing-error window on credit cards) and **Reg E** (EFT/debit cards).
+- **Canada:** Provincial consumer protection acts (Ontario CPA, BC BPCPA, Quebec CPA — Quebec imposes strict automatic-renewal limits and clear pre-renewal notices for fixed-term contracts). **FCAC** (https://www.canada.ca/en/financial-consumer-agency.html) oversees bank/card dispute rights; Canadian banks allow revoking Pre-Authorized Debits (PADs) via Payments Canada Rule H1.
+- **Mexico:** **PROFECO** (Federal Consumer Protection Law) requires clear recurring-charge disclosure and straightforward cancellation; card disputes escalate via bank + **CONDUSEF**.
+
+## South America
+- **Brazil:** **CDC** (Consumer Defense Code, enforced by **PROCON** and Senacon) gives consumers a **7-day unconditional right of withdrawal** (*direito de arrependimento*) on remote/online sign-ups and prohibits abusive silent renewals. Recurrent card/Pix Automático authorizations can be revoked via the issuing bank.
+- **Argentina:** Consumer Defense Law (Law 24.240) mandates a prominent ***Botón de Baja*** ("Cancel Subscription" button) directly on the provider's homepage for covered digital/telecom/subscription services, plus a 10-day withdrawal right.
+- **Chile:** **SERNAC** enforces consumer-protection amendments requiring online cancellation parity ("as easy to cancel as to sign up") and clear renewal disclosures.
+- **Colombia:** **SIC** (Superintendencia de Industria y Comercio) enforces Law 1480 e-commerce withdrawal rights and billing transparency.
+- **Peru & Other South American nations (Uruguay, Ecuador, Bolivia, Paraguay):** Peru **INDECOPI** handles recurring-billing disputes; exact notice-window days for smaller nations are `unverified`.

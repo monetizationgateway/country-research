@@ -1,0 +1,13 @@
+# Warranty — Americas Statutory Warranty & Lemon Law Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Federal **Magnuson-Moss Warranty Act** (15 U.S.C. § 2301, enforced by **FTC**, https://www.ftc.gov/) bans illegal "warranty void if removed" tie-in clauses — manufacturers cannot void your warranty for using third-party parts or DIY maintenance unless they prove your part/work caused the defect. State **UCC Implied Warranty of Merchantability** applies even when a written warranty is short (unless lawfully sold "as-is"). **State Lemon Laws** cover defective new vehicles (and used cars in select states like NY/MA/NJ/CT) after a threshold number of repair attempts or days out of service.
+- **Canada:** Provincial Sale of Goods Acts establish implied conditions of merchantable quality and durability; **Quebec Consumer Protection Act (LPC)** goes furthest with a statutory **legal warranty of reasonable durability** (often protecting appliances/electronics for years beyond a 1-year factory sticker!) and a strict prohibition on deceptive extended-warranty pitches without first disclosing the free legal warranty. Auto disputes: **CAMVAP** (free national arbitration for new/recent vehicle defects).
+- **Mexico:** Federal Consumer Protection Law (LFPC, enforced by **PROFECO**) mandates a minimum **90-day statutory warranty** on goods/services (often longer by category), and warranty periods pause while an item is in repair.
+
+## South America
+- **Brazil:** **CDC (Consumer Defense Code, Art. 26)** grants a mandatory **90-day legal warranty** for durable goods (30 days for non-durable), which **stacks on top of** any contractual manufacturer warranty (so a 1-year factory warranty = 1 year + 90 days!). For hidden defects (*vício oculto*), the 90-day clock starts only when the defect appears; if not repaired within **30 days**, the buyer can choose replacement, full refund, or price reduction.
+- **Argentina:** Consumer Defense Law (Law 24.240) mandates a **6-month statutory warranty** on new durable goods (3 months on used goods) and requires manufacturers/importers to ensure spare parts and technical service.
+- **Chile:** **Garantía Legal 6×3** (SERNAC, strengthened in 2022) gives buyers **6 months** from purchase to choose freely between free repair, replacement, or full refund for defective products!
+- **Colombia:** Consumer Statute (Law 1480, SIC) mandates a **1-year default legal warranty** on new goods when no longer period is stated.
+- **Peru & Other South American nations:** Peru **INDECOPI** enforces suitability (*idoneidad*) warranties; exact statutory day-counts for smaller South American nations are `unverified`.

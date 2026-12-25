@@ -1,0 +1,15 @@
+# University — Europe, UK & Russia Graduate & PhD Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom:** Taught Master's (**MSc/MA/MBA**) are intensely focused **1-year full-time** programs (saving a full year of living costs & opportunity cost vs. 2-year US Master's!). Funded PhDs are advertised via **UKRI** Doctoral Training Partnerships, **FindAPhD**, and university studentships (check Home vs. International fee coverage carefully!). Flagship scholarships: **Chevening**, **Commonwealth**, **Gates Cambridge**, **Rhodes**, **Clarendon**. Post-study work: **Graduate Route** (2 yrs Master's, 3 yrs PhD — verify current UK Home Office rules).
+- **Ireland:** 1-year taught Master's + **Research Ireland** (merged IRC/SFI) PhD fellowships; **Third Level Graduate Programme** (Stamp 1G, up to 24 months post-study work for Master's/PhD!).
+
+## Western, Central & Northern Europe
+- **Germany:** Public universities charge **€0 tuition** (only ~€150–€400/semester administrative/transit fee!) for most Master's & PhD programs, including hundreds of **English-taught** degrees (note Baden-Württemberg & TUM exceptions for non-EU students — verify on **DAAD**, https://www.daad.de/en/!). PhD candidates are commonly hired on paid university/Max Planck/Fraunhofer employment contracts (TV-L E13). **18-month Job Seeker Residence Permit** after graduation!
+- **Netherlands:** Research PhDs are **salaried university employees** (4-year collective labor agreement [CAO] with pension, holiday pay, and paid leave — apply to specific advertised job vacancies on `academictransfer.com`!); 1-year *Zoekjaar* (Orientation Year) post-study work permit.
+- **Sweden & Nordic Countries (Norway, Finland, Denmark):** PhDs in Sweden/Norway/Denmark are **salaried employment positions** with full social benefits! Tuition is free for EU/EEA citizens; non-EU Master's students pay tuition (apply for **Swedish Institute [SI]** / university tuition waivers).
+- **Switzerland:** ETH Zurich & EPFL charge modest public tuition (~CHF 1,500–4,500/yr; check recent ETH non-EU fee tier!) and pay among the highest salaried PhD stipends in the world.
+- **France:** Low public university Master's fees (or *Grandes Écoles* MSc/MiM), **Campus France**, **Eiffel Excellence Scholarship**, and salaried *Contrat Doctoral* / CIFRE industrial PhDs.
+- **EU-Wide Flagship:** **Erasmus Mundus Joint Masters (EMJM)** offer fully funded multi-country Master's degrees (tuition + monthly living stipend + travel) open globally!
+- **Spain, Italy (DSU regional need-based scholarships!), Poland, Portugal, Greece:** Verify Bologna ECTS credit compatibility and national diploma-recognition (*ANABIN* / *ENIC-NARIC*) rules; smaller-country stipend tables are `unverified`.
+- **Russia:** Government quota scholarships exist; verify international degree recognition and sanctions impact before applying.

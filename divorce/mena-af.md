@@ -1,0 +1,11 @@
+# Divorce (Peacemaker) — MENA & Africa Counseling, Mediation & Safety Overflow (Checked 25 Dec 2026)
+
+## Middle East & Arab Nations
+- **United Arab Emirates:** **Safety:** Dubai Foundation for Women & Children **800-111** / **999**. **Peacemaking & Reconciliation:** Both Dubai Courts and Abu Dhabi Judicial Department operate dedicated **Family Guidance & Reconciliation Committees** (*Tawjeeh Usari* — confidential, free mandatory reconciliation & mediation sessions aimed at helping couples repair communication before conflict escalates!) alongside DHA/DOH-licensed private couples therapists (EFT/Gottman).
+- **Saudi Arabia:** **Safety:** **1919** (Domestic Violence Reporting Center). **Peacemaking:** Ministry of Justice ***Taradhi*** electronic reconciliation platform & certified family-reconciliation counselors (*Islah Dhat al-Bayn*) provide structured mediation.
+- **Israel:** **Safety:** **118** (Ministry of Welfare 24/7 line). **Counseling & Mediation:** Certified couples therapists (*Aguda* — Israeli Association for Couple & Family Therapy) + mandatory **Information, Assessment & Coordination (*Mahut*)** mediation units that prioritize de-escalation and child-centered dialogue.
+- **Qatar (Wifaq Family Consulting Center!), Jordan, Egypt, Morocco, Kuwait, Bahrain, Oman:** Family-guidance centers and trusted community/licensed clinical counselors provide culturally sensitive reconciliation support; private session fees are `unverified`.
+
+## Major African Nations
+- **South Africa:** **Safety:** GBV Command Centre **0800 428 428**. **Counseling & Mediation:** **FAMSA** (Families South Africa — nationwide affordable marriage & relationship counseling!), HPCSA-registered couples psychologists, and **FAMAC / SAAM** family mediators.
+- **Kenya, Nigeria, Ghana & Other African nations:** Licensed marriage & family therapists (e.g., Kenya Association of Professional Counsellors), community mediation, and national domestic-safety helplines (Kenya **1195**); private counseling fees are `unverified`.

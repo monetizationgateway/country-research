@@ -1,0 +1,13 @@
+# Landlord — Europe, UK & Russia Landlord Compliance Overflow (Checked 25 Dec 2026)
+
+## UK & Ireland
+- **United Kingdom (England):** Strictest checklist in the English-speaking world — before serving valid notices or avoiding £30k fines, landlords MUST provide: (1) **Deposit protection** (TDS/DPS/MyDeposits) + Prescribed Information within 30 days, (2) annual **Gas Safety Certificate (CP12)**, (3) 5-year **EICR** electrical safety report, (4) valid **EPC** (minimum E; check proposed C-rating timeline!), (5) **Right to Rent** checks, (6) working smoke/CO alarms, and (7) GOV.UK *"How to Rent"* guide. Watch **Section 24** mortgage-interest restriction (20% tax credit instead of full deduction for individual landlords) and local selective/HMO licensing!
+- **Ireland:** Mandatory annual tenancy registration with **RTB** (https://www.rtb.ie/), compliance with **Rent Pressure Zone (RPZ)** caps, Minimum Standards for Rented Houses, and **Revenue** rental-income filing (Form 11 / Local Property Tax).
+
+## Western, Central & Northern Europe
+- **Germany:** Strict tenant protection makes no-fault termination impossible except proven *Eigenbedarf* (personal/family use) or serious breach; annual ***Nebenkostenabrechnung*** (operating-cost statement) MUST be delivered within **12 months** of the billing period or the landlord forfeits back-billing rights!
+- **France:** Mandatory **DDT** diagnostics + minimum **DPE energy rating** (G-rated *passoires thermiques* banned from new leases from Jan 2025, F-rated from 2028!); winter eviction ban (*trêve hivernale* Nov 1–Mar 31); choose between *Micro-Foncier* / *Régime Réel* (unfurnished) or **LMNP** (furnished depreciation).
+- **Netherlands:** Comply with **WWS points system** (*Wet betaalbare huur*) rent ceilings, municipal *opkoopbescherming* (buy-to-let bans in major cities!), and Box 3 tax treatment.
+- **Spain:** Deposit statutory *fianza* with regional housing body, obey regional *zona tensionada* rent caps (e.g., Catalonia), and check strict municipal **STR/tourist licenses** (*VUT*).
+- **Italy (*Cedolare Secca* 21% / 10% flat tax option), Switzerland (rent tied to official *Referenzzinssatz* mortgage reference rate), Sweden (co-op board permission mandatory before subletting):** Verify municipal STR bans and tax filings locally (`unverified` for smaller EU states).
+- **Russia:** Individual landlords can register as *samozanyaty* (4%–6% tax on residential rent up to statutory cap) or pay 13%+ NDFL; verify local migration registration rules for foreign tenants.

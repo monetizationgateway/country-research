@@ -1,0 +1,13 @@
+# Benefits — MENA & Africa Workplace & Public Benefits Overflow (Checked 25 Dec 2026)
+
+## Middle East & Arab Nations
+- **United Arab Emirates:** Private-sector expat workers receive mandatory **End-of-Service Gratuity** (or employer-opted **Savings Scheme** alternative — verify calculation on MOHRE), **Involuntary Loss of Employment (ILOE)** mandatory unemployment insurance (must subscribe on time to remain eligible!), and mandatory employer-provided health insurance (Abu Dhabi, Dubai, and expanding federal mandate). Emirati nationals enroll in **GPSSA** / Abu Dhabi Pension Fund.
+- **Saudi Arabia:** **GOSI** covers Saudi nationals (pensions + **SANED** unemployment) and occupational-hazard coverage for expats; mandatory **End-of-Service Award (EOSB)** under Saudi Labor Law and mandatory employer health insurance (CHI) for private-sector staff and dependents.
+- **Israel:** **Bituach Leumi (National Insurance Institute)** administers unemployment, maternity/reserve-duty pay, child allowances, and old-age pensions; mandatory **Employer Pension + Severance (*Pitzuyim*)** contributions and **Keren Hishtalmut** (tax-advantaged study fund — one of Israel's highest-value workplace perks!).
+- **Qatar, Kuwait, Bahrain, Oman, Egypt, Jordan, Morocco:** GCC countries provide mandatory End-of-Service Gratuity for expats and national social-insurance funds for citizens; Egypt (NOSI), Jordan (SSC), and Morocco (CNSS) run contributory social-security funds. Current-year benefit ceilings and eligibility formulas are `unverified`.
+
+## Major African Nations
+- **South Africa:** **UIF** (Unemployment Insurance Fund — 1% employer + 1% employee; covers unemployment, maternity, illness, adoption), **SASSA** social grants (Old Age, Child Support, Disability), and workplace **Pension/Provident Funds** under the **Two-Pot Retirement System** (implemented Sep 2024: Savings Pot accessible once/tax year, Retirement Pot preserved!).
+- **Nigeria:** **PenCom** Contributory Pension Scheme (minimum 10% employer + 8% employee for covered firms), **NHIA** health insurance, and **NHF** housing fund.
+- **Kenya:** **NSSF** (upgraded Tier I/II rates — verify current phase-in), **SHIF** (Social Health Insurance Fund, replacing NHIF), and Affordable Housing Levy.
+- **Ghana (SSNIT) & Other African nations:** Mandatory statutory pension/social-security funds exist for formal-sector workers; informal-sector coverage and current-year contribution ceilings are `unverified`.

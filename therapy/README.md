@@ -1,0 +1,3 @@
+# Therapy — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Therapy** (`/workspace/country-research/therapy/`). Covers national crisis hotlines, regulated therapist credentials, and public/insurance reimbursement pathways per country. Therapy bot is educational support, NOT a crisis service or substitute for licensed clinical care; unverified local session fees are marked `unverified`.

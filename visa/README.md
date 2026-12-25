@@ -1,0 +1,3 @@
+# Visa — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Visa** (`/workspace/country-research/visa/`). Covers short-stay tourist/business visas, electronic travel authorizations (eTA/ESTA/ETA), transit visas, and official embassy portals per country. Not legal advice — ALWAYS verify rules for YOUR exact passport nationality on official government sites before booking non-refundable tickets; unverified fees are marked `unverified`.

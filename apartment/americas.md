@@ -1,0 +1,11 @@
+# Apartment — Americas Tenant Rights & Deposit Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Tenant law is strictly **state and city-level** (always check municipal rent-stabilization and just-cause eviction rules!). Federal **Fair Housing Act** (HUD, https://www.hud.gov/) bars discrimination on protected classes and requires lead-paint disclosures on pre-1978 housing. Examples of strict state rules: **California** caps security deposits at **1 month's rent** for most landlords (AB 12) and requires move-in/move-out photos + itemized accounting within 21 days; **New York** caps deposits at 1 month's rent with 14-day return deadline; **Texas** requires deposit accounting within 30 days (Texas Property Code § 92).
+- **Canada:** Provincial tenancy boards govern leases — **Ontario (LTB)** mandates the Ontario Standard Lease, bans security/damage deposits (only last-month rent deposit allowed!), and applies rent-control guidelines to units first occupied before Nov 15, 2018; **British Columbia (RTB)** caps deposits at 0.5 month's rent + annual provincial rent-increase cap; **Quebec (TAL)** requires standard lease forms and gives tenants strong right to remain (*maintien dans les lieux*).
+- **Mexico:** State civil codes govern leases; landlords commonly require 1–2 months' deposit plus a local property-owning guarantor (*fiador*) or a *póliza jurídica* (legal lease bond).
+
+## South America
+- **Brazil:** Tenancy Law (*Lei do Inquilinato*, Law 8.245/1991) allows only **one** guarantee type per lease (typically 3-month deposit *caução*, guarantor *fiador*, or rental insurance *seguro-fiança*), standard 30-month residential terms, and annual inflation adjustment (IGP-M or IPCA).
+- **Argentina:** Recent national lease-law deregulation (DNU 70/2023) returned contract currency, duration, and indexation frequency to party negotiation — verify every adjustment clause carefully in writing!
+- **Chile, Colombia, Peru & Other South American nations:** Colombia Law 820 caps annual residential rent increases at prior-year CPI (IPC) and limits notice; exact deposit-return days for smaller South American states are `unverified`.

@@ -1,0 +1,10 @@
+# Pharmacy — Americas Drug Regulators & Rx Savings Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Regulated by **FDA** (https://www.fda.gov/drugs; **Orange Book** verifies AB-rated bioequivalent generics!). **Huge US cash-price hack:** Always compare your insurance copay against transparent cash prices (**Cost Plus Drugs**, **GoodRx**, **Amazon Pharmacy**, **Costco/Walmart $4 lists**) — cash generics are frequently 50%–80% cheaper than insurance copays! For brand drugs, check **manufacturer copay cards** (commercial insurance only; prohibited under Medicare/Medicaid) and **Patient Assistance Programs (PAPs)**; **Medicare Part D** carries a statutory annual out-of-pocket cap ($2,000 in 2025, inflation-adjusted from 2026 — verify current CMS cap on `medicare.gov`!). Verify online pharmacies via **NABP Safe.Pharmacy**.
+- **Canada:** Regulated by **Health Canada** (DIN — Drug Identification Number on every legal pack!). Provincial pharmacare plans (e.g., Ontario OHIP+/Trillium, BC Fair PharmaCare, Quebec RAMQ) cap out-of-pocket drug costs by income; Canadian pharmacists have expanded scope to prescribe for minor ailments (UTIs, pink eye, refills — varies by province!).
+- **Mexico:** Regulated by **COFEPRIS**; generics (*genéricos intercambiables*) are widely affordable at major chains, while antibiotics and controlled substances strictly require a Mexican doctor's prescription (*receta médica*).
+
+## South America
+- **Brazil:** Regulated by **ANVISA**; generic drugs carry a mandatory **yellow band with large "G"** (bioequivalent!). Public **Farmácia Popular** program offers **free** or deeply subsidized chronic meds (hypertension, diabetes, asthma, cholesterol) at participating private pharmacies with CPF + prescription!
+- **Argentina (ANMAT), Chile (ISP), Colombia (INVIMA), Peru (DIGEMID):** Look for official bioequivalence seals (*Bioequivalente* in Chile); exact provincial subsidy ceilings for smaller nations are `unverified`.

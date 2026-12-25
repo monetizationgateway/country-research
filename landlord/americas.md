@@ -1,0 +1,10 @@
+# Landlord — Americas Landlord Compliance & Tax Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Federal **Fair Housing Act** (HUD) strictly governs advertising, screening criteria, and reasonable accommodations (incl. assistance animals) — apply **identical, written, objective screening standards** to every applicant! State/city laws control deposit caps/escrow, rent control, and **court-only eviction** (self-help lockouts/utility shutoffs are illegal nationwide and carry heavy statutory damages). Tax: **IRS Schedule E** (rental income, deductible operating expenses, 27.5-year residential depreciation, passive-activity loss rules — consult a CPA).
+- **Canada:** Provincial tenancy tribunals (**Ontario LTB**, **BC RTB**, **Quebec TAL**) strictly enforce standardized leases, statutory rent-increase caps, and prescribed notice forms (e.g., Ontario N4/N12 — bad-faith personal-use evictions carry severe fines up to 12 months' rent!). Tax: **CRA Form T776** (Statement of Real Estate Rentals); non-resident landlords face 25% gross withholding unless filing **NR6** for net-income withholding.
+- **Mexico:** Issue **CFDI** tax invoices for rental income under SAT's *Régimen de Arrendamiento* (or RESICO if eligible); use a notarized lease or *póliza jurídica* for eviction protection.
+
+## South America
+- **Brazil:** *Lei do Inquilinato* (Law 8.245/1991) permits *ação de despejo* for non-payment; individual landlords declare monthly rental income via **Carnê-Leão** (Receita Federal) and register leases properly.
+- **Chile, Colombia, Argentina, Peru & Other South American nations:** Written contracts, municipal tax declarations, and court-ordered eviction procedures apply; exact court timelines and local landlord-tax deductions for smaller states are `unverified`.

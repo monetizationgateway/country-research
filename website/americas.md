@@ -1,0 +1,13 @@
+# Website — Americas Legal, Privacy & Payment Overflow (Checked 25 Dec 2026)
+
+## North America
+- **United States:** Federal **FTC** rules require clear disclosure of material endorsements/affiliate links (16 CFR Part 255) and truthful pricing; **ADA Title III** / WCAG 2.1 AA accessibility lawsuits heavily target e-commerce and local-service sites. State privacy laws (**California CCPA/CPRA**, Virginia VCDPA, Colorado CPA, Texas TDPSA, etc.) require "Do Not Sell/Share" links and Global Privacy Control (GPC) handling when revenue/data thresholds apply. **COPPA** applies strictly to sites directed at children under 13.
+- **Canada:** **PIPEDA** (federal) plus Quebec's strict **Law 25** (mandatory Privacy Officer contact on site, French-language storefront rules under Charter of the French Language / Bill 96 for Quebec, opt-in cookie consent for tracking/profiling). **CASL** enforces strict opt-in consent and unsubscribe rules for commercial email lists. Accessibility: Ontario **AODA** (WCAG 2.0 AA).
+- **Mexico:** **LFPDPPP** requires a published *Aviso de Privacidad* (Privacy Notice) before collecting personal data; **PROFECO** enforces transparent MXN pricing, total-cost display, and return disclosures for online stores. Local payment rails: SPEI, OXXO cash vouchers, Mercado Pago.
+
+## South America
+- **Brazil:** **LGPD** (Law 13.709/2018, enforced by ANPD) requires clear legal basis for processing, DPO (*Encarregado*) contact info, and data-subject rights portal; **CDC** (Consumer Defense Code) grants online buyers a mandatory **7-day right of withdrawal** (*direito de arrependimento*). Essential local payment rails: **Pix** (instant), Boleto Bancário, and domestic installment cards.
+- **Argentina:** Personal Data Protection Law (Law 25.326, AAIP) + mandatory *Botón de Arrepentimiento* (10-day withdrawal button) on Argentine e-commerce sites (verify current display mandate locally).
+- **Chile:** Law 19.628 (modernized data-protection framework enacted 2024; verify effective transition dates) and SERNAC online consumer transparency rules.
+- **Colombia:** Law 1581 (Habeas Data, SIC) requires explicit *Autorización de Tratamiento de Datos*; local payment rail: PSE.
+- **Peru & Other South American nations (Uruguay, Ecuador, Bolivia, Paraguay):** Peru Law 29733 (ANPD) + mandatory digital *Libro de Reclamaciones* for Peruvian e-commerce; remaining country thresholds and local payment fees are `unverified`.

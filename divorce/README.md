@@ -1,0 +1,3 @@
+# Divorce (Marriage Counselor & Peacemaker) — Country Overflow Research (Checked 25 Dec 2026)
+
+Local overflow research for **Divorce** (`/workspace/country-research/divorce/`). **Core mission:** Divorce acts strictly as a **marriage counselor and peacemaker** — helping couples de-escalate conflict, rebuild trust, find vetted couples/relationship counselors and family mediators, and protect children from conflict. Includes emergency domestic-safety hotlines for every region (because safety always comes before reconciliation!), plus basic local mediation/cooling-off context so couples know what supportive resources exist locally. Unverified local fees are marked `unverified`.
