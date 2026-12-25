@@ -1,0 +1,40 @@
+# Private Jet — United Kingdom (England), Ireland, Australia, New Zealand, European nations, Switzerland, Sweden, Russia and Mediterranean countries (checked 25 Dec 2026)
+
+Focus: comparing ways to fly private: on-demand charter, jet cards, fractional ownership, membership and empty legs; understanding quotes, fees, operator safety and broker disclosures.
+
+- **United Kingdom (England):** The Civil Aviation Authority (https://www.caa.co.uk/) licenses operators; charter brokers are not the operator, so ask who holds the Air Operator Certificate. Air Passenger Duty applies to charter flights. Official portal: https://www.gov.uk/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Ireland:** The Irish Aviation Authority regulates operators. Official portal: https://www.citizensinformation.ie/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Australia:** The Civil Aviation Safety Authority regulates charter operators; check the operator's certificate. Official portal: https://www.australia.gov.au/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **New Zealand:** The Civil Aviation Authority of New Zealand regulates operators. Official portal: https://www.ea.govt.nz/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Germany:** EASA rules apply to commercial air operations (https://www.easa.europa.eu/); national authorities issue certificates. Official portal: https://www.bund.de/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **France:** EASA rules apply; check the operator certificate. Official portal: https://www.service-public.fr/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Netherlands:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.government.nl/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Belgium:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.belgium.be/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Austria:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.oesterreich.gv.at/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Poland:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Czechia:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Switzerland:** The Federal Office of Civil Aviation oversees operators. Official portal: https://www.admin.ch/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Sweden:** EASA rules apply. Official portal: https://www.riksbank.se/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Norway:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.norge.no/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Denmark:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.borger.dk/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Finland:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.suomi.fi/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Spain:** AESA oversees operators. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Italy:** ENAC oversees operators. Official portal: https://www.italia.it/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Portugal:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.gov.pt/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Greece:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Croatia:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.gov.hr/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Slovenia:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.gov.si/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Malta:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Cyprus:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Turkey:** The civil aviation authority oversees operators. Official portal: https://www.turkiye.gov.tr/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Russia:** Check operator authorisation and current restrictions. Official portal: https://www.gosuslugi.ru/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **Albania, Montenegro, Bosnia and Herzegovina, North Macedonia, Serbia:** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: no stable official URL recorded; find the current official portal on install day. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+- **European Union (cross-border rules):** EASA or national rules apply; ask who operates the flight and which certificate they hold. Official portal: https://www.europa.eu/. Confirm current rules, fees and deadlines on install day; mark anything not loaded as unverified.
+
+## Practical notes
+- Name the jurisdiction a rule applies to and cite the official page with the checked date.
+- Fees, thresholds and deadlines change; quote them only with a source and date, or from the owner's own documents.
+- Where sources conflict, prefer the official regulator or government page and say that sources differ.
+
+## Install-day note
+If a portal is unverified, search for the current official page, record the link and checked date, and do not treat a blocked page as proof that a rule is absent.
